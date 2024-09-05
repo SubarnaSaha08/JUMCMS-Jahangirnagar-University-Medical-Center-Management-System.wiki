@@ -35,6 +35,14 @@ After logging in patient will be directed to patient dashboard.
 ## Stock Manager Dashboard: 
 After logging in stock manager will be directed to stock manager dashboard.
 
+## Lab Technician Dashboard: 
+After logging in patient will be directed to Lab Technician dashboard.
+## Make Appointment: 
+Patient will see an option to make an appointment with the doctor.
+## Prescribe Medicine: 
+Doctor will see an option to prescribe medicine for the patient.
+## Test Report Submit:  
+Lab technician will see an option to submit test report.
 
 
 
