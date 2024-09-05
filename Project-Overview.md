@@ -19,3 +19,22 @@
 
 # 1 Overview of the project
 JUMCMS
+
+
+
+
+# 2 Project flow screens and flow
+
+
+
+
+# 3 User interface
+
+
+
+
+# 4 Usage
+
+
+
+# 5 Assets
