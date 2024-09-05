@@ -18,7 +18,7 @@
 </div>
 
 # 1 Overview of the project
-JUMCMS
+Jahangirnagar University Medical Center Management System is a digitalized medical center system which aims to elevate the traditional JU Medical Centre into an advanced healthcare facility, benefiting patients, doctors, store officers, and lab technicians at Jahangirnagar University. Through online appointment scheduling, secure access to medical information, and personalized health insights, patients (including instructors, students, and staff) will have an efficient healthcare experience. Responsible doctors can use advanced instruments to enhance diagnosis, patient monitoring, and informed decision-making, while also supporting seamless care coordination. The overall goal of JUMCMS is to elevate healthcare standards, foster a healthy campus community, and optimize medical services.
 
 
 
