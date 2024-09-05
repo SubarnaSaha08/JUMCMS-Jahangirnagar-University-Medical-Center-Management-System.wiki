@@ -1,6 +1,6 @@
 ## Date Time
 September 5, 2023, 11:30 AM
-## Platform
+## Location
 Offline, CSE - 203
 ## Meeting Chair
 Sabrina Akter Shahana
