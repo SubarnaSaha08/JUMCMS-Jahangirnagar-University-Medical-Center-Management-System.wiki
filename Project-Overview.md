@@ -24,10 +24,7 @@ Jahangirnagar University Medical Center Management System is a digitalized medic
 
 
 # 2 Project flow screens and flow
-
-
-
-
+/Resources/Images/ProjectOverview.drawio.png
 # 3 User interface
 ## Login Sign-Up Screen: 
 After Entering to our system user will see login and sign up button.
