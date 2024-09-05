@@ -1,7 +1,7 @@
 ## Date
 September 5, 2024
 ## Location
-Offline, CSE Lab - 203
+Offline, JU CSE Lab - 203
 ## Time
 11:31 PM - 12:00 PM
 ## Meeting Chair and Note Taker
