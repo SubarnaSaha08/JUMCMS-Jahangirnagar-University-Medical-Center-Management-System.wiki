@@ -4,6 +4,8 @@ September 5, 2024
 Offline, CSE Lab - 203
 ## Time
 11:31 PM - 12:00 PM
+## Meeting Chair and Note Taker
+Sabrina Akter Shahana and Subarna Saha
 ## Attendees
 * Subarna Saha(SS)
 * Fatima Binte Aziz(FB)
