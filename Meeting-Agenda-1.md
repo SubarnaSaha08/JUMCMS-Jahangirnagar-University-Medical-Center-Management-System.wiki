@@ -1,4 +1,4 @@
-## Date Time
+## Date and Time
 September 5, 2023, 11:30 AM
 ## Location
 Offline, CSE - 203
