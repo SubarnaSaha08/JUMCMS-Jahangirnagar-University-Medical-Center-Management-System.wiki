@@ -1,7 +1,7 @@
 ## Date and Time
 September 5, 2023, 11:30 AM
 ## Location
-Offline, CSE - 203
+Offline, JU CSE Lab- 203
 ## Meeting Chair
 Sabrina Akter Shahana
 ## Note Taker
