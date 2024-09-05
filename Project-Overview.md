@@ -29,6 +29,15 @@ Jahangirnagar University Medical Center Management System is a digitalized medic
 
 
 # 3 User interface
+## Login Sign-Up Screen: 
+After Entering to our system user will see login and sign up button.
+## Doctor Dashboard: 
+ After logging in doctor will be directed to doctor dashboard. 
+## Patient Dashboard: 
+After logging in patient will be directed to patient dashboard.
+## Stock Manager Dashboard: 
+After logging in stock manager will be directed to stock manager dashboard.
+
 
 
 
