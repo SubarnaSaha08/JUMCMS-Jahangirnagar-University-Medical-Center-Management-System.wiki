@@ -17,7 +17,7 @@ Through the digitization of the outdated, conventional system, this system will 
 # Project flow screens and flow
 This diagram outlines the screen flow for the JU Medical Center Management System, detailing the distinct dashboards and access permissions for various user roles: Admin, Doctor, Patient, Lab Technician, and Store Manager. Each role has a specialized interface and specific access rights tailored to their responsibilities, ensuring efficient management of medical data and operations while maintaining security and data integrity.
 
-![projectFlow](Resources/Images/ProjectOverview.png")
+![projectFlow](Resources/Images/ProjectOverview.png)
 # User Interface
 # Usage
 # Assets
