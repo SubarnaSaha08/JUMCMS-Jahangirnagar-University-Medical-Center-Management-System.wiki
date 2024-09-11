@@ -7,7 +7,7 @@
 * Shabrina Akter Shahana(Class roll: 2147)
 * Saud Al Nahian(Class roll: 214)
 ## Title
-Jahangirnagar University Medical Center Managemennt System
+Jahangirnagar University Medical Center Management System
 # Overview of the project
 The Jahangirnagar University Medical Center now manages its treatment procedures through a manual approach.  Patients need to make an appointment at the desk to see a doctor when they arrive, and these appointments are manually recorded in paper records. All other crucial tasks, including patient referrals, bed reservations, ambulance services, and more, are also managed manually.
 The management of the medical center must put in a lot of work to keep accurate and current records for both staff and students under this manual approach. Manual record-keeping is made much more difficult by the finite amount of storage space for tangible data.
@@ -16,6 +16,8 @@ We suggest creating a stand-alone program to handle the essential features of th
 Through the digitization of the outdated, conventional system, this system will offer intelligent features for making doctor appointments. Using digitized lab findings and prescriptions will also help physicians and lab technicians. This technology will also help with inventory management of medications and other medical supplies.
 # Project flow screens and flow
 This diagram outlines the screen flow for the JU Medical Center Management System, detailing the distinct dashboards and access permissions for various user roles: Admin, Doctor, Patient, Lab Technician, and Store Manager. Each role has a specialized interface and specific access rights tailored to their responsibilities, ensuring efficient management of medical data and operations while maintaining security and data integrity.
+
+![project_flow](Resources/Images/ProjectOverview.png")
 # User Interface
 # Usage
 # Assets
