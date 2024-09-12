@@ -45,7 +45,8 @@ This diagram outlines the screen flow for the JU Medical Center Management Syste
 
 [[Resources/Images/Labtech2.png]]
 *Rescheduling interface of user*
-
+[[Resources/Images/store-keeper.png]]
+*Store keeper dashboard for medicine dispense*
 # Usage
 
 # Assets
