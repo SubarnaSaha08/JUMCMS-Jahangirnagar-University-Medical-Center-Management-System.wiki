@@ -64,4 +64,11 @@ This user story addresses the need for a certification system that verifies and 
 
 The system not only helps  the certification process but also reduces manual paperwork, thus saving time for the administration. This feature ensures patients receive timely assistance and have access to the necessary medical care without delay due to financial constraints.
 
+### Usage for **Publish Preventive Health Information on Seasonal Diseases**:
+Seasonal diseases such as dengue, flu, and viral fevers are prevalent in Bangladesh, especially during certain times of the year. Preventing these diseases largely depends on public awareness and the adoption of preventive measures. Many of these illnesses can be significantly reduced if the community is informed about symptoms, precautions, and proper health practices.
+
+This user story emphasizes the necessity for the Jahangirnagar University Medical Center to have a platform where health professionals can regularly publish information such as blog posts, posters, or videos related to seasonal diseases. These materials would educate students, faculty, and staff on how to prevent the spread of common diseases and reduce their impact.
+
+Providing timely and well-organized information through the system ensures that the community remains well-informed and can take proactive steps to protect themselves. It also helps reduce the burden on the medical center by minimizing the number of preventable cases. By fostering awareness, the medical center plays a key role in promoting public health and safety on campus.
+
 # 6 Assets
