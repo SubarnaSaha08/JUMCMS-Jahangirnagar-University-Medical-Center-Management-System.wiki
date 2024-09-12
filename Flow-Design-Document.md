@@ -26,7 +26,9 @@ This diagram outlines the screen flow for the JU Medical Center Management Syste
 ![Home Page](Resources/Images/home-page.png)
 *Home page of Jahangirnagar University Medical Center Management System.*
 [[Resources/Images/Admin Dashboard.webp]]
-*Admin will be able to select a patient by searching with the Name or patient ID in this Screen"
+*Admin will be able to select a patient by searching with the Name or patient ID in this Screen*
+[[Resources/Images/approve.webp]]
+*Admin will be able to approve or reject a patuients request for fundraising*
 # Usage
 
 # Assets
