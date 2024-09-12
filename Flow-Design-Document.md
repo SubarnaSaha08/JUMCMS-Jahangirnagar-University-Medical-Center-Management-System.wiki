@@ -36,10 +36,10 @@ This diagram outlines the screen flow for the JU Medical Center Management Syste
 [[Resources/Images/approve.webp]]
 
 ## 4.5 The dashboard which will be viewed when the doctor logs into the system. The doctor will be able to see the information of appointments and waiting patients here. 
-![Doctor Dashboard](Resorces/Images/doctorDashbiard.png)
+![Doctor Dashboard](Resources/Images/doctorDashboard.png)
 
 ## 4.6 This user interface will be used by the doctor to prescribe a patient and to enter necessary details of a consultation.
-![Prescribe Patient](Resorces/Images/prescribePatient.png)
+![Prescribe Patient](Resources/Images/prescribePatient.png)
 
 ## 4.7 Patient will be able to search for doctors from this page 
 [[Resources/Images/searchdoctor.webp]]
