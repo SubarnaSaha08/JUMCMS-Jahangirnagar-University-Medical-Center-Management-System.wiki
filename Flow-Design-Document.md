@@ -79,4 +79,12 @@ This user story introduces an appointment booking feature, allowing patients to 
 
 The appointment system provides patients with the flexibility to choose the most convenient time slots, minimizing disruption to their academic or work schedules. It also reduces administrative workload by automating the appointment process, thus improving overall patient satisfaction and operational efficiency at the medical center.
 
+### Usage for **Collect Test Reports and Prescriptions**:
+
+Patients visiting the Jahangirnagar University Medical Center often require medical tests and prescriptions for their treatment. Traditionally, collecting physical copies of test reports and prescriptions can be time-consuming, prone to errors, and result in misplaced documents. Additionally, this manual process may cause delays in receiving timely medical care.
+
+This user story highlights the need for a digital system where patients can easily access their test reports and prescriptions online. By allowing patients to retrieve their medical documents directly from the system, the medical center ensures that patients have instant access to important information, improving the continuity of care.
+
+This feature reduces the risk of lost or misplaced records, enhances patient convenience, and helps maintain a centralized, organized medical database. With everything stored in one place, patients can follow up on their health conditions, share reports with other healthcare providers if needed, and avoid unnecessary repeat visits just to collect documents. It also contributes to a more efficient, paperless system within the medical center.
+
 # 6 Assets
