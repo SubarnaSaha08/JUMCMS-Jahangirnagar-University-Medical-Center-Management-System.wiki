@@ -48,5 +48,11 @@ This diagram outlines the screen flow for the JU Medical Center Management Syste
 [[Resources/Images/store-keeper.png]]
 *Store keeper dashboard for medicine dispense*
 # Usage
+### Usage for **Certify Patients for Public Fund Collection**:
 
+In many cases, patients at the Jahangirnagar University Medical Center may require expensive treatments that are beyond their financial means. For such patients, the ability to collect public donations can be a crucial source of support. However, before the public or charity organizations contribute, they need verification that the patient genuinely requires financial aid. 
+
+This user story addresses the need for a certification system that verifies and certifies the financial situation of patients. The certification process allows the medical center to officially endorse the patient's need, giving assurance to potential donors. The certificate can be shared with individuals or organizations, ensuring transparency and trust in the fundraising process.
+
+The system not only helps streamline the certification process but also reduces manual paperwork, thus saving time for the administration. This feature ensures patients receive timely assistance and have access to the necessary medical care without delay due to financial constraints.
 # Assets
