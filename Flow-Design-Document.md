@@ -25,7 +25,7 @@ This diagram outlines the screen flow for the JU Medical Center Management Syste
 # User Interface
 ![Home Page](Resources/Images/home-page.png)
 *Home page of Jahangirnagar University Medical Center Management System.*
-
+[[Resources/Images/Admin Dashboard.webp]]
 # Usage
 
 # Assets
