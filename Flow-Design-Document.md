@@ -54,5 +54,5 @@ In many cases, patients at the Jahangirnagar University Medical Center may requi
 
 This user story addresses the need for a certification system that verifies and certifies the financial situation of patients. The certification process allows the medical center to officially endorse the patient's need, giving assurance to potential donors. The certificate can be shared with individuals or organizations, ensuring transparency and trust in the fundraising process.
 
-The system not only helps streamline the certification process but also reduces manual paperwork, thus saving time for the administration. This feature ensures patients receive timely assistance and have access to the necessary medical care without delay due to financial constraints.
+The system not only helps  the certification process but also reduces manual paperwork, thus saving time for the administration. This feature ensures patients receive timely assistance and have access to the necessary medical care without delay due to financial constraints.
 # Assets
