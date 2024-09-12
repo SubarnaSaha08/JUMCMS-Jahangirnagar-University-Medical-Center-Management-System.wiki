@@ -36,7 +36,7 @@ This diagram outlines the screen flow for the JU Medical Center Management Syste
 
 
 [[Resources/Images/searchdoctor.webp]]
-*Patient will be able to search for doctors from this page*
+*Patient will be able to search for doctors from this page *
 
 [[Resources/Images/appointment.webp]]
 *Patient will be able to make appointment from this page*
