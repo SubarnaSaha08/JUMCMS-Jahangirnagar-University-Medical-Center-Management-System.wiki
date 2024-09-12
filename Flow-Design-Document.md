@@ -71,4 +71,12 @@ This user story emphasizes the necessity for the Jahangirnagar University Medica
 
 Providing timely and well-organized information through the system ensures that the community remains well-informed and can take proactive steps to protect themselves. It also helps reduce the burden on the medical center by minimizing the number of preventable cases. By fostering awareness, the medical center plays a key role in promoting public health and safety on campus.
 
+### Usage for **Make Appointment for Visiting Doctors**:
+
+The Jahangirnagar University Medical Center serves a large population of students, faculty, and staff. Without a proper appointment system, patients often face long waiting times, overcrowded reception areas, and scheduling conflicts, making the experience stressful and inefficient for both patients and medical staff.
+
+This user story introduces an appointment booking feature, allowing patients to schedule their visits to doctors at specific times. By enabling patients to book appointments in advance, the system ensures a more organized and streamlined process. It reduces waiting times and helps doctors manage their schedules effectively, resulting in more focused attention on each patient.
+
+The appointment system provides patients with the flexibility to choose the most convenient time slots, minimizing disruption to their academic or work schedules. It also reduces administrative workload by automating the appointment process, thus improving overall patient satisfaction and operational efficiency at the medical center.
+
 # 6 Assets
