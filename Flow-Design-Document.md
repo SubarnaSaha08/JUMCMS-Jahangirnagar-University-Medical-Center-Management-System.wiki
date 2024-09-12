@@ -40,6 +40,11 @@ This diagram outlines the screen flow for the JU Medical Center Management Syste
 [[Resources/Images/appointment.webp]]
 *Patient will be able to make appointment for visiting the doctor from this page*
 
+[[Resources/Images/Labtech1.png]]
+*Dashboard of Labtechnician*
+
+[[Resources/Images/Labtech2.png]]
+*Rescheduling interface of user*
 
 # Usage
 
