@@ -1,11 +1,11 @@
 # 1 Team and Title Details
 ## 1.1 Team Details
-* Subarna Saha(Class roll: 349)
-* Fatima Binte Aziz(Class roll: 367)
-* Md. Hasan Al Mamun(Class roll: 399)
-* Sudipta Singha(Class roll: 408)
-* Shabrina Akter Shahana(Class roll: 2147)
-* Saud Al Nahian(Class roll: 2149)
+* Subarna Saha(Class Roll: 349)
+* Fatima Binte Aziz(Class Roll: 367)
+* Md. Hasan Al Mamun(Class Roll: 399)
+* Sudipta Singha(Class Roll: 408)
+* Shabrina Akter Shahana(Class Roll: 2147)
+* Saud Al Nahian(Class Roll: 2149)
 
 ## 1.2 Title
 Jahangirnagar University Medical Center Management System
