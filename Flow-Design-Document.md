@@ -29,6 +29,9 @@ This diagram outlines the screen flow for the JU Medical Center Management Syste
 ## 4.2 User Interface which will be used by any user to log into the system
 ![Log-in Pgae](Resources/Images/logIn.png)
 
+## 4.3 Sign up page for user
+![sign up page](Resources/Images/sign-up.png)
+
 ## 4.3 Admin will be able to select a patient by searching with the Name or patient ID in the user interface
 [[Resources/Images/Admin Dashboard.webp]]
 
