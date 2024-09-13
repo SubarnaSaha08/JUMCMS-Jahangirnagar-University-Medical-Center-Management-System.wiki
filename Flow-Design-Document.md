@@ -90,4 +90,21 @@ This user story highlights the need for a digital system where patients can easi
 
 This feature reduces the risk of lost or misplaced records, enhances patient convenience, and helps maintain a centralized, organized medical database. With everything stored in one place, patients can follow up on their health conditions, share reports with other healthcare providers if needed, and avoid unnecessary repeat visits just to collect documents. It also contributes to a more efficient, paperless system within the medical center.
 
+
+### Usage for **Reschedule Test Appointment**:
+
+At the Jahangirnagar University Medical Center, rescheduling test appointments is crucial for maintaining flexibility and accommodating patients' changing needs. The current system allows lab technicians to reschedule test appointments to more suitable times if required. This ensures that the lab technician can have the tests performed at times that better fit the schedules, improving the flexibility of the system.
+
+When a lab technician needs to reschedule an appointment, the system provides a streamlined process to facilitate this change. If the rescheduling process encounters issues, such as system errors or unavailable time slots, the technician receives an error message to address the issue promptly. On successful rescheduling, the system updates the appointment details in the database, ensuring accurate records.
+
+Additionally, the system automatically sends an email to the patient with the updated appointment information, maintaining clear communication. An audit trail is maintained for all rescheduling actions, capturing essential details such as the technician’s identity, original and new appointment details, ensuring transparency and accountability.
+
+### Usage for **Submit Test Report**:
+
+The Jahangirnagar University Medical Center's lab report submission system enables lab technicians to efficiently upload and manage lab reports for patient access. This feature ensures that once a lab report is prepared, it can be submitted promptly, making it available for patients to review and download as needed.
+
+When a lab technician submits a test report, the system confirms successful submission with a confirmation message. The report's status is updated to “Ready” on the website, reflecting its availability. Patients are notified via email about the status of their report, ensuring they are informed about its readiness.
+
+The system also provides a "Download" button for patients to easily download their test report in PDF format. This feature enhances accessibility and convenience, allowing patients to view and retain their reports directly from the system.
+
 # 6 Assets
