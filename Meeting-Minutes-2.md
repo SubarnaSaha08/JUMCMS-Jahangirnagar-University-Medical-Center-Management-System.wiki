@@ -38,7 +38,7 @@ Google Meet
 ## Assigned Members & Deadlines
 |Action|Member(s)|Deadline|
 |:----:|:-------:|:------:|
-|Research about **MVC**|HS, NH|20/09/2024|
-|Research about **ECB**|FB|20/09/2024|
-|Research about **CQRS**|SS, SA|20/09/2024|
-|Design draft of **Database Schema**|SD|20/09/2024|
+|Research about **MVC**|SS, SA|20/09/2024|
+|Research about **ECB**|HS, FB|20/09/2024|
+|Research about **CQRS**|SD, NH|20/09/2024|
+|Design draft of **Database Schema**|SS, SD, HS|20/09/2024|
