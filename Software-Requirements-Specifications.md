@@ -9,10 +9,15 @@
 Prepared by:
 
 **Subarna Saha (Roll: 349)**  
-**Hasan Al Mamun (Roll: 399)**  
-**Fatima Binte Aziz (Roll: 367)**  
+
+**Hasan Al Mamun (Roll: 399)**
+
+**Fatima Binte Aziz (Roll: 367)**
+
 **Sudipta Singha (Roll: 408)**
-**Shabrina Akter Shahana (Roll: 2147)**  
+
+**Shabrina Akter Shahana (Roll: 2147)** 
+ 
 **Saud Al Nahian (Roll: 2149)**   
 
 **Department of Computer Science and Engineering**  
@@ -81,4 +86,42 @@ Access their medical records, schedule appointments, and receive notifications o
 - Ensuring all input data is validated and sanitized to prevent SQL injection, cross-site scripting (XSS), and other injection attacks.
 - Implementation of secure session management practices, including timeouts and invalidation after inactivity.
 
+# 3 Requirements
+## 3.2 Non Functional Requirements
+
+### 3.2.1 Security
+- **Data Encryption**: Every sensitive patient data must be secured while it's at rest and while it's in transit (using TLS).
+- **Authentication and Authorization**: To guarantee that only authorized users (such as administrators, doctors, lab-technicians, and patients) can access particular areas of the system, multi-factor authentication (MFA) and role-based access control (RBAC) must be implemented by the system.
+- **Audit Trails**: For the sake of accountability and compliance with the law, the system must keep track of all access to and modifications made to patient records.
+
+### 3.2.2 Performance
+- **Response Time**: For routine tasks (such as collecting patient records and booking appointments), the system should respond to user inputs in less than two seconds.
+- **Transaction Throughput**: Without noticeably degrading performance, the system should be able to manage at least 50 concurrent transactions (such as patient check-ins and record modifications).
+
+### 3.2.3 Reliability
+- **Uptime**: In order to guarantee availability during crucial operations, especially during emergencies, the system's uptime must be at least 99.9%.
+- **Backup and Recovery**: Patients' data must be automatically backed up every day, and in the event of a breakdown, the system must be able to be restored in an hour.
+
+### 3.2.4 Scalability
+- **Horizontal Scalability**: To handle growing numbers of users or transactions, the system must be able to accommodate the addition of additional servers or cloud resources without requiring large code changes.
+- **Database Scalability**: Over time, the database should be able to handle the increasing volume of patient records and medical data without experiencing any performance issues.
+
+### 3.2.5 Usability
+- **User Interface**: For various user roles (such as doctors, patients, and lab technicians), the system should have an intuitive, user-friendly interface that requires little training.
+- **Accessibility**: To guarantee that people with impairments can use the system, it must adhere to accessibility standards (such as WCAG).
+
+### 3.2.6 Interoperability
+- **System Integration**: Using common protocols like HL7 or FHIR, the system should interface with other systems like laboratory software, pharmaceutical systems, and insurance providers with ease.
+- **API Availability**: Provide safe APIs so that you can integrate with other healthcare systems and guarantee real-time data exchange.
+
+### 3.2.7 Compliance
+- **Regulatory Compliance**: Healthcare-related regulations like the *Digital Security Act, 2018* and *Bangladesh Medical and Dental Council Act, 2010* must be complied with by the system in order to safeguard patient privacy.
+- **Legal Compliance**: Verify that the system complies with regional legislation regarding data exchange, insurance processing, and the maintenance of medical records.
+
+### 3.2.8 Maintainability
+- **Modular Architecture**: Modular systems enable quick updates or replacements of specific parts without impacting the system as a whole.
+- **Code Documentation**: To make it simple for upcoming developers to comprehend and alter the system, all code needs to be thoroughly documented.
+
+### 3.2.9 Data Integrity
+- **Consistency Checks**: By preventing data loss or corruption and carrying out routine data consistency checks, the system must guarantee the integrity of medical records.
 
