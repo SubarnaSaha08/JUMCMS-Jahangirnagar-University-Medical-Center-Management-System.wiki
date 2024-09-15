@@ -11,8 +11,9 @@ Prepared by:
 **Subarna Saha (Roll: 349)**  
 **Hasan Al Mamun (Roll: 399)**  
 **Fatima Binte Aziz (Roll: 367)**  
+**Sudipta Singha (Roll: 408)**
 **Shabrina Akter Shahana (Roll: 2147)**  
-**Md. Soad Anam (Roll: 385)**  
+**Saud Al Nahian (Roll: 2149)**   
 
 **Department of Computer Science and Engineering**  
 **Jahangirnagar University, Savar, Dhaka**
@@ -79,4 +80,5 @@ Access their medical records, schedule appointments, and receive notifications o
 - Complying with all the laws and regulations to ensure security and confidentiality of patient data.
 - Ensuring all input data is validated and sanitized to prevent SQL injection, cross-site scripting (XSS), and other injection attacks.
 - Implementation of secure session management practices, including timeouts and invalidation after inactivity.
+
 
