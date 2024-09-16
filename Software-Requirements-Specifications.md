@@ -380,8 +380,10 @@ As an **admin**, I want to publish information and preventive measures related t
 - If the admin clicks the "Publish" button, the content will be made visible on the health center’s public dashboard and through other communication channels.
 
 <u>***Failure:***</u>
-- If the admin clicks the "Cancel" button, the system will discard any unsaved changes and return to the main dashboard.
-
+-If the admin tries to publish the content without selecting a disease type or tags, the system will display an error message prompting the admin to complete these required fields.
+-If the admin uploads a file that exceeds the system’s file size limit or an unsupported format, an error message will appear, and the admin will be asked to upload a valid file.
+-If there is a network connectivity issue while publishing the content, the system will save the post as a draft and notify the admin that the action couldn't be completed due to connectivity issues.
+-If the system encounters an internal error while processing the post, the admin will be notified, and the content will be saved as a draft for later review and publication.
 ### 3.1.9 Make Appointment for Visiting Doctors
 As a **patient**, I want to schedule an appointment with a doctor, so that I can receive medical consultation at a convenient time.  
 
