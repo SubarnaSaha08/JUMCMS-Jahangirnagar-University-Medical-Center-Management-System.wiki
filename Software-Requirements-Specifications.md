@@ -188,6 +188,42 @@ with patients for medical tests.
 - Administrators need the ability to certify and authorize medical certificates to legitimate patients in need
 of financial help.
 
+## 2.3 Operating Environment
+### 2.3.1 Hardware Platform
+The system is intended to function on common hardware, such as:
+- Desktops: Intel Core i5 processor or equivalent, 8GB RAM.
+- Laptops: Intel Core i3 processor or equivalent, 4GB RAM.
+- Mobile Devices: iOS devices, Android devices.
+
+### 2.3.2 Operating Systems
+The system is compatible with the following operating systems:
+- Windows: Windows 10 (64-bit) or later.
+- macOS: macOS Catalina (10.15) and above.
+- Linux: Ubuntu 20.04 LTS or later, Debian 10 or later and Fedora 34 or later.
+- Mobile: iOS 11.0 and above, Android 9.0 and above.
+
+### 2.3.3 Database Compatibility
+Relational databases are supported by the system, including:
+- SQLite: Version 3.34 or later (default for lightweight applications).
+- PostgreSQL: Version 13 or later.
+- MySQL: Version 8.0 or later.
+- MariaDB: Version 10.5 or later.
+
+### 2.3.4 Development tools
+Relational databases are supported by the system, including:
+- Python: Version 3.11 or later.
+- Django: Version 4.2 or later.
+- virtualenv: Version 20.4.0 or later (optional, but widely used).
+- Git: Version 2.30 or later.
+- Docker: Version 20.10.7 or later.
+- Docker Compose: Version 1.29.2 or later.
+
+### 2.3.5 Softwares
+The technology works well with latest web browsers:
+- Microsoft Edge.
+- Google Chrome.
+- Mozilla Firefox.
+
 ## 2.4 Constraints
 ### 2.4.1 Technical Constraints
 - Utilization of role-based access control (RBAC) to restrict access to confidential data according to user roles.
