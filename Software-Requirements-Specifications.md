@@ -41,13 +41,23 @@ The Software Requirements Specification (SRS) for the Jahangirnagar University M
 
 By addressing the specific needs of each group, this SRS aims to foster a shared understanding among all stakeholders involved in the development and utilization of the Jahangirnagar University Medical Centre Management System.
 
+## 1.3 Intended Use
+The Software Requirements Specification (SRS) for the JU Medical Center project is designed to serve as a comprehensive guide for various stakeholders involved in the development and implementation of a state-of-the-art healthcare facility. To provide a detailed and structured description of the system’s functionalities, requirements, and design specifications. This document is designed to serve as a comprehensive guide for various stakeholders throughout the development and implementation process. The intended uses of this SRS include:
+
+* **Stakeholders and Hospital Management Authorities:** They will use this document to understand the system’s functionalities, benefits, and potential impact on the healthcare facility, facilitating informed decision-making.
+* **Project Developers:** The SRS provides project managers with an overview of the project’s scope, objectives, and features, enabling them to effectively manage the development process and ensure that it meets organizational goals.
+* **Project Managers:** For users (Patients and Doctors), their interaction with the system primarily occurs through the functional requirements.
+* **End Users(Patients and Doctors):** Requires a thorough and secure dashboard to monitor system functions.
+* **Project Testers:** Project testers will rely on this SRS to create effective testing strategies, develop test cases, and ensure the system’s performance and reliability align with the specified requirements.
+* **Marketing Personnel:** Marketing teams will refer to the SRS to accurately convey the system’s features and advantages, helping to promote the system effectively.
+
+In summary, this SRS ensures that all parties involved—stakeholders, developers, managers, end users, testers, and marketing personnel—have a clear and consistent understanding of the system’s requirements and objectives. This clarity will aid in the smooth development, testing, management, and communication processes throughout the project lifecycle.
+
 ## 1.5 Risk Definition
 Risks are potential problems or uncertainties that could negatively impact the successful completion of this
-project. Identifying and documenting risks in the system is essential to anticipate challenges and plan mitiga-
-tion strategies. Some risks associated with this system include:
+project. Identifying and documenting risks in the system is essential to anticipate challenges and plan mitigation strategies. Some risks associated with this system include:
 ### 1.5.1 Technical Risks
-The system may encounter performance bottlenecks if a large number of concurrent users access the appoint-
-ment scheduling and medical report retrieval features. In the system codebase, reliance on third-party libraries
+The system may encounter performance bottlenecks if a large number of concurrent users access the appointment scheduling and medical report retrieval features. In the system codebase, reliance on third-party libraries
 and tools may introduce risks if those dependencies become outdated or unsupported.
 ### 1.5.2 Security Risks
 The system deals with sensitive medical information, so there is a risk of data breaches if proper security
