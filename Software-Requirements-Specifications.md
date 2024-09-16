@@ -159,6 +159,50 @@ inline message explaining the correct format.
 - If the password does not meet the system’s requirements. The system will display a message on how to
 strengthen it and provide real-time feedback on password strength.
 
+### 3.1.7 Certify Patients for Public Fund Collection
+As an **admin**, I want to certify patients who require financial assistance for treatment, so that they can collect public donations with an official certification from the institution.  
+
+#### Confirmation:
+
+<u>**Success:**</u>
+- If the admin clicks the "Certify Patient" button, the system will provide a textbox to enter the patient’s ID.
+- If the admin doesn't have the patient’s ID, they can use the search option to find the patient by name or other identifiers.
+- If the patient is registered in the system, the system will display their full medical treatment records, including diagnostic details, treatment plans, and associated costs.
+- If the patient has financial need, the system will display their financial history (e.g., unpaid medical bills, financial aid applications).
+- If the admin approves the certification, the system will auto-generate a certification letter containing:
+  - Patient’s name, ID, and treatment details.
+  - Financial need assessment. 
+  - Official seal of the institution.
+  - Signature line for the authorized official.
+  - A unique QR code for verification online.
+- If needed, the admin can edit the letter’s content before confirming, including adding custom notes or additional instructions.
+- If the admin clicks "Confirm":
+  - The certification letter will be saved in the system and marked as “Completed” in the logs.
+  - The system will send a notification to the patient, informing them that their certification has been approved.
+  - The system will redirect the admin to the main dashboard.
+- After generating the certification, the admin will have an option to print the certification directly from the system.
+
+<u>**Failure:**</u>
+- If the admin clicks "Cancel," the system will return to the main dashboard without saving any changes.
+- If the patient is not found in the system, an error message "Patient not registered" will be displayed, and the admin can either enter the patient’s details manually or register the patient.
+- If the certification fails to generate due to system issues, an error message will appear, prompting the admin to retry or contact support.
+
+
+### 3.1.8 Publish Information and Preventive Measures for Seasonal Diseases
+As an **admin**, I want to publish information and preventive measures related to seasonal diseases, so that patients and the public can stay informed and reduce the impact of these diseases.  
+
+#### Confirmation:
+
+<u>**Success:**</u>
+- If the admin clicks the "Create Post" button, the system will provide options to create a blog post, upload a poster, or embed a video.
+- If the admin selects the Blog Post option, the system will display a rich-text editor where the admin can draft and format the content.
+- If the admin selects the Poster or Video option, the system will provide a file upload feature where the admin can upload a poster image or video file.
+- If the admin uploads a video, the system will allow embedding a video link from platforms like YouTube.
+- If the content is created or uploaded, the system will prompt the admin to categorize the post by disease type (e.g., Dengue, Influenza) and select relevant tags (e.g., prevention tips, symptoms, treatment).
+- If the admin clicks the "Publish" button, the content will be made visible on the health center’s public dashboard and through other communication channels.
+
+<u>**Failure:**</u>
+- If the admin clicks the "Cancel" button, the system will discard any unsaved changes and return to the main dashboard.
 
 
 ## 3.2 Non Functional Requirements
