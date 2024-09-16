@@ -31,8 +31,8 @@ August 31, 2023
 
 # 2 Overall Description
 
-## 2.2 User Classes and Characteristics
-### 2.2.1 Administrator
+## 2.1 User Classes and Characteristics
+### 2.1.1 Administrator
 Responsible for overall system management, including user management, configuration, and supervising operations.
 #### Characteristics:
 - **Role**: System supervisor
@@ -40,7 +40,7 @@ Responsible for overall system management, including user management, configurat
 - **Tasks**: Account authentication, user management, system maintenance, access control.
 - **Special Needs**: Requires a thorough and secure dashboard to monitor system functions.
 
-### 2.2.2 Doctor
+### 2.1.2 Doctor
 Use the system to manage patient records, write prescriptions, and view medical histories.
 #### Characteristics:
 - **Role**: The primary healthcare providers within the system.
@@ -48,14 +48,14 @@ Use the system to manage patient records, write prescriptions, and view medical 
 - **Tasks**: Access and update patient records, prescribe medications and tests, schedule and manage appointments.
 - **Special Needs**: Requires quick access to patient histories and decision-support tools.
 
-### 2.2.3 Laboratory Technician
+### 2.1.3 Laboratory Technician
 Enter, organize, and maintain lab results, as well as reschedule test appointments.
 #### Characteristics:
 - **Role**: Employee who manages lab tests and test appointments.
 - **Technical Expertise**: Moderate; experienced with lab management software.
 - **Tasks**: Input test reports, manage lab workflows, schedule test appointments.
 
-### 2.2.4 Store Manager
+### 2.1.4 Store Manager
 Manage and dispense medications according to prescriptions and handle inventory.
 #### Characteristics:
 - **Role**: Employee who is in charge of the medical store.
@@ -63,13 +63,55 @@ Manage and dispense medications according to prescriptions and handle inventory.
 - **Tasks**: Dispense medications, manage and update inventory.
 - **Special Needs**: Needs accurate and up-to-date prescription data and inventory tracking.
 
-### 2.2.5 Patient
+### 2.1.5 Patient
 Access their medical records, schedule appointments, and receive notifications or updates.
 #### Characteristics:
 - **Role**: Individuals receiving medical care within the system.
 - **Technical Expertise**: Varies; Some people might not have much technological experience.
 - **Tasks**: Schedule appointments, view medical records, collect prescriptions and test reports, receive notifications.
 - **Special Needs**: Requires a simple, accessible interface with clear instructions and support.
+
+## 2.2 User Needs
+<!-- User Needs Edited by Sudipta -->
+Our system will provide smart functionalities for scheduling doctor appointments by digitizing the old traditional system. It will also facilitate doctors and lab technicians by using digital prescriptions and digital lab
+reports. Inventory management of medicines and other medical supplies will also be benefited by this system.
+Some specific user needs of this system include:
+
+### 2.2.1 General User:
+- Users require secure login functionality to protect their sensitive medical information, with different
+access levels for doctors, admins, and patients.
+- Users need an intuitive and easy-to-use interface, considering that users may not be highly technical.
+- Users need the ability to easily access and read vlogs published by the admin about seasonal diseases
+without requiring any login or access permissions.
+- Users need a contact with ambulance drivers page so that they can communicate with ambulance drivers
+in case of emergency.
+
+### 2.2.2 Doctors:
+- Doctors require an intuitive interface for watching patient queues, schedules, and canceling appointments.
+- Doctors need an intuitive interface for prescribing medications, tests, and suggestions to patients.
+
+### 2.2.3 Patients:
+- Patients need the ability to schedule appointments with doctors for treatment and with lab technicians
+for testing medical conditions.
+- Patients need easy retrieval of medical reports and prescriptions using the system.
+- Patients need the ability to apply for an emergency medical certificate for financial help.
+
+### 2.2.4 Storekeeper:
+- Store keepers will be able to directly dispense medicines to patients and keep logs of it in the system.
+- Storekeepers need the ability to update stock information in the system and track the availability of
+medicines and medical supplies.
+
+### 2.2.5 Laboratory Technician:
+- Laboratory technicians will need the ability to create test reports and publish them to the system so
+that authorized patients can view them.
+- Lab technicians require an easy-to-use interface for checking , scheduling, and rescheduling appointments
+with patients for medical tests.
+
+### 2.2.6 Administrator:
+- Administrators need access to manage system accounts and authenticate new users.
+- Administrators need the ability to add blogs and articles about seasonal diseases, tips, and suggestions.
+- Administrators need the ability to certify and authorize medical certificates to legitimate patients in need
+of financial help.
 
 ## 2.4 Constraints
 ### 2.4.1 Technical Constraints
@@ -87,6 +129,38 @@ Access their medical records, schedule appointments, and receive notifications o
 - Implementation of secure session management practices, including timeouts and invalidation after inactivity.
 
 # 3 Requirements
+## 3.1 Functional Requirements
+### 3.1.1 Sign Up
+<!-- Sign Up Edited by Sudipta -->
+As a **User**, 
+I want to create an account in the system,
+so that I become a registered user in the system.
+#### Confirmation
+**<u>Success:</u>**
+- If all the required information is correctly filled out and valid, the system will successfully submit account
+creation form to the admin.
+- If admin verifies the account, the system will automatically send a verification link to the user’s provided
+email address.
+- If the user verifies the email address, the system shows “Verification complete” and displays the option
+to log in.
+
+**<u>Failure:</u>**
+- If any of the required information is missing after submitting the account creation form, the system will
+show the message “Please enter the required information first” and highlight the specific information that
+is missing.
+- If the email address given by the user is already registered, the system will show a message “This email
+is associated with another account” and provide an option for resetting the password and logging in.
+- If the phone number given by the user is already registered, the system will show a message “This phone
+number is associated with another account” and provide an option for resetting the password and logging
+in.
+- If the email entered is not in a valid format or non-existent, the system will display the message: “Invalid
+email address” and prompt the user to re-enter a valid email address.The system will also provide an
+inline message explaining the correct format.
+- If the password does not meet the system’s requirements. The system will display a message on how to
+strengthen it and provide real-time feedback on password strength.
+
+
+
 ## 3.2 Non Functional Requirements
 
 ### 3.2.1 Security
