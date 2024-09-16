@@ -361,9 +361,11 @@ As an **admin**, I want to certify patients who require financial assistance for
 - After generating the certification, the admin will have an option to print the certification directly from the system.
 
 <u>***Failure:***</u>
-- If the admin clicks "Cancel," the system will return to the main dashboard without saving any changes.
-- If the patient is not found in the system, an error message "Patient not registered" will be displayed, and the admin can either enter the patient’s details manually or register the patient.
-- If the certification fails to generate due to system issues, an error message will appear, prompting the admin to retry or contact support.
+- If the admin enters an invalid or incomplete patient ID, the system will display an error message prompting the admin to re-enter a valid ID or use the search function to find the patient.
+- If the admin attempts to certify a patient whose financial need is not documented in the system (e.g., no unpaid bills or financial aid applications), the system will block the certification and display a message: "Financial need not verified. Certification cannot proceed."
+- If the certification letter fails to generate due to missing mandatory details (e.g., treatment details or financial need assessment), the system will prompt the admin to complete the missing information before proceeding.
+- If there is a network or server issue during the certification process, the system will notify the admin, and the certification process will be paused, with the option to retry later.
+- If the admin tries to certify a patient who has already been certified for public funds within a restricted time frame, the system will prevent the action and display a message: "Patient certification already completed within the allowed period."
 
 
 ### 3.1.8 Publish Information and Preventive Measures for Seasonal Diseases
