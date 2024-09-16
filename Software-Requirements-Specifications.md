@@ -398,9 +398,11 @@ As a **patient**, I want to schedule an appointment with a doctor, so that I can
 - The system will update the doctor’s schedule and prevent overlapping appointments.
 
 <u>***Failure:***</u>
-- If the patient clicks "cancel" during the process, the system will return to the main dashboard without saving any information.
-- If the patient clicks "confirm," the appointment will be added to the system records and displayed in the patient's dashboard for future reference.
-
+- If the patient tries to schedule an appointment but all available time slots are already booked, the system will display a message: "No available time slots. Please choose another doctor or date."
+- If the patient selects an invalid time (e.g., outside of the doctor’s working hours), the system will show an error message: "Invalid time selection. Please select a valid time slot."
+- If there is a system issue preventing the appointment from being saved, the system will notify the patient with an error message: "Appointment could not be scheduled due to a system error. Please try again later."
+- If the patient enters incomplete or invalid personal details (e.g., missing contact information), the system will prompt them to correct the information before proceeding.
+- If there is a network issue, the system will notify the patient that the process could not be completed, and the appointment will not be saved. The patient can then retry once the issue is resolved.
 ### 3.1.10 Collect Test Reports and Prescriptions
 As a **patient**, I want to access my test reports and prescriptions online, so that I can easily view and download my medical information.  
 
@@ -413,9 +415,10 @@ As a **patient**, I want to access my test reports and prescriptions online, so 
 - The system will send a notification to the patient when new test reports or prescriptions are added.
 
 ***<u>Failure:</u>***
-- If the patient clicks "cancel," the system will return to the main dashboard without taking any action.
-- If the patient clicks "confirm" after selecting a report or prescription, the document will be downloaded, and the system will log the activity.
-
+- If the patient tries to access test reports or prescriptions but none are available in their medical records, the system will display a message: "No test reports or prescriptions available at this time."
+- If there is a system error while retrieving the reports or prescriptions, the system will display an error message: "Unable to retrieve medical records. Please try again later."
+- If the patient selects a report or prescription but the file is corrupted or missing, the system will notify the patient with an error message: "File not available or corrupted. Please contact support."
+- If there is a network or server issue during the download process, the system will notify the patient that the download failed and offer an option to retry once the issue is resolved.
 ### 3.1.11 Reschedule test appointments
 <!--Reschedule test appointments Edited by Shabrina -->
 As a **lab technician**, I want to reschedule a test appointment, so that I can ensure the patient receives their test at a more convenient time if needed.
