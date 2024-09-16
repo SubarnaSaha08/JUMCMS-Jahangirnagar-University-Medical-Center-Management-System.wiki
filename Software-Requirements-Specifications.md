@@ -446,6 +446,7 @@ As a **lab technician**, I want to submit the prepared lab report, so that the r
 - If there is an error during the report submission process, the system will display an error message and the report will not be saved.
 
 ### 3.1.13 Visit the Seasonal Diseases Portal
+<!--Submit Test Report Edited by Nahian -->
 As a lab technician, I want to access the Seasonal Diseases Portal, so that I can view important information regarding current seasonal diseases and provide relevant guidance to patients.
 
 **Confirmation**
@@ -464,6 +465,7 @@ information including symptoms, treatment options, and preventive measures.
 display an error message and suggest the user try again later.
 
 ### 3.1.14 View Ambulance Information
+<!--Submit Test Report Edited by Nahian -->
 As a lab technician, I want to view ambulance information, so that I can quickly access details about available ambulances in case of emergencies or patient transportation needs.
 
 **Confirmation**
