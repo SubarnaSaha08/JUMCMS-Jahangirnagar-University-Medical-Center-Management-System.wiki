@@ -204,6 +204,35 @@ As an **admin**, I want to publish information and preventive measures related t
 <u>**Failure:**</u>
 - If the admin clicks the "Cancel" button, the system will discard any unsaved changes and return to the main dashboard.
 
+### 3.1.9 Make Appointment for Visiting Doctors
+As a **patient**, I want to schedule an appointment with a doctor, so that I can receive medical consultation at a convenient time.  
+
+#### Confirmation:
+
+<u>**Success:**</u>
+- If the patient clicks "Make Appointment," the system will display available doctors and their time slots.
+- The system will allow the patient to select a doctor, choose an available time, and confirm the appointment.
+- If the patient selects a time slot, the system will send a confirmation message via email or SMS with the appointment details.
+- The system will update the doctor’s schedule and prevent overlapping appointments.
+
+<u>**Failure:**</u>
+- If the patient clicks "cancel" during the process, the system will return to the main dashboard without saving any information.
+- If the patient clicks "confirm," the appointment will be added to the system records and displayed in the patient's dashboard for future reference.
+
+### 3.1.10 Collect Test Reports and Prescriptions
+As a **patient**, I want to access my test reports and prescriptions online, so that I can easily view and download my medical information.  
+
+#### Confirmation:
+
+<u>**Success:**</u>
+- If the patient clicks "View Reports & Prescriptions," the system will display a list of available test reports and prescriptions based on their medical records.
+- The system will allow the patient to select and download the desired reports or prescriptions in PDF format.
+- If a test report or prescription is not yet available, the system will display a message indicating the expected availability date.
+- The system will send a notification to the patient when new test reports or prescriptions are added.
+
+**<u>Failure:</u>**
+- If the patient clicks "cancel," the system will return to the main dashboard without taking any action.
+- If the patient clicks "confirm" after selecting a report or prescription, the document will be downloaded, and the system will log the activity.
 
 ## 3.2 Non Functional Requirements
 
