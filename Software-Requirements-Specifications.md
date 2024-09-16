@@ -294,10 +294,62 @@ inline message explaining the correct format.
 - If the password does not meet the system’s requirements. The system will display a message on how to
 strengthen it and provide real-time feedback on password strength.
 
+### 3.1.2 Log in
+As a **user,** I want to log into the system so that access my personal account securely and carry out tasks making use of the services that are accessible to authorized users.
+
+**Confirmation**
+
+***<u>Success:</u>***
+- If the user ticks "Remember me" option before logging into the system, the system will automatic login next time.
+- If the user doesn't tick "Remember me" option before logging into the system , the system will force login next time.
+- If the user logs into the system successfully, the system will display their personal dashboard and grant access to certain facilities.
+
+***<u>Failure:</u>***
+- If the email address entered by the user isn't registered yet, the system will show a message: "Not registered yet?" and provide an option to create an account.
+- If the user account authorization is still pending, the system will show a message: "Authorization is still in progress for your account".
+- If the user forgets their password, they can select the "Reset password" option to reset the password using the registered email address.
+- If the password entered by the user isn't correct, the system will show a message: "Invalid username/password" and provide an option to enter the correct credentials.
+- If the user's account has been inactive for a certain period (e.g., six months), the system requires the user to reset their password or verify their email before allowing login.
+- If the user enters the wrong password more than three times, the system will send a verification code to the user's email address and ask the user to enter the code to log in.
+
+### 3.1.3 See the information of waiting patients
+As a **doctor**, I want to see the information of waiting patients so that I can effectively evaluate their medical history, get ready for appointments, and deliver quick, well-informed care.
+
+**Confirmation**
+
+***<u>Success:</u>***
+- If the Doctor selects a patient from the waiting list, the system displays the patient's details along with the reason for the visit and any medical history available.
+- If the Doctor selects "Contact Patient", the system offers options to send an email if remote consultation is needed.
+- If the Doctor selects "Start Consultation", the system initiates a session where the doctor can create prescriptions or treatment plans for the patient.
+- If the Doctor selects "Cancel Appointment", the system removes the patient from the waiting list and sends a cancellation notification to the patient via email.
+- If the Doctor views "Emergency Cases First", the system sorts the waiting list to show patients with critical or emergency cases (e.g., victim of road accident) at the top, ensuring that they are attended to first.
+
+***<u>Failure:</u>***
+- If the system fails to retrieve or display the list of waiting patients due to technical issue, the doctor may not be able to know about the upcoming appointments.
+
+### 3.1.4 Prescribe medicines and tests for a patient
+As a **doctor**, I want to prescribe medicines and tests for a patient so that I can make sure the patient gets the right care and evaluations that are specific to their health.
+
+**Confirmation**
+
+***<u>Success:</u>***
+- If the Doctor selects the "View Patient History" option, the system redirects him to a page for displaying the patient's medical history, including previous diagnoses and prescriptions.
+- If Doctor selects the "Prescribe the patient" button from the list of waiting patients for him, system displays a form to prescribe to the patient.
+- If the Doctor selects "Assign bed" option, system displays the information of available beds.
+- If the Doctor selects the "Refer to Specialist" option, the system will display a list of doctors from nearby hospitals. 
+- If the Doctor selects the "Discharge Patient" option, the system updates the information of previously occupied bed.
+- If the Doctor selects the "Exit" option, the system returns him/her to the home screen without saving any changes.
+- If the Doctor selects "Save" option, system stores the prescription in Database with an unique prescription id and sends the prescription the patient through email.
+
+***<u>Failure:</u>***
+- If the prescription form cannot be submitted due to a system error or incomplete data, the doctor may be unable to prescribe medicines or tests. 
+- If the system fails to retrieve or display the patient's medical history due to technical issue, the doctor may not have access to essential information for making informed decisions. 
+- If the system is down or experiencing technical issues at the time of prescribing, the doctor may be unable to complete the prescription process or access necessary functionalities.
+- If the system fails to save the prescription in the database or encounters issues while sending the prescription to the patient via email, it could lead to the patient not receiving the necessary medication instructions.
+
 ### 3.1.5 Dispense Medicines to Patients
 <!-- Dispense Medicines Edited by Sudipta -->
-As a **storekeeper,** I want to dispense prescribed medicines to patients, so that patients can
-receive the correct medications efficiently and on time.
+As a **storekeeper,** I want to dispense prescribed medicines to patients, so that patients can receive the correct medications efficiently and on time.
 
 **Confirmation**
 
@@ -311,10 +363,8 @@ preparing them for dispatch.
 logs. Also, the system updates the inventory.
 
 ***<u>Failure:</u>***
-- If the patient is not registered in the system, the system will allow the storekeeper to enter medicine
-names manually.
-- If the medicines are not available in the inventory, the storekeeper records the unavailable medicines in
-the system
+- If the patient is not registered in the system, the system will allow the storekeeper to enter medicine names manually.
+- If the medicines are not available in the inventory, the storekeeper records the unavailable medicines in the system.
 
 ### 3.1.6 Update Stock Information
 As a **storekeeper**, I want to update the stock information after dispensing or receiving new sup-
@@ -323,20 +373,14 @@ plies, so that the inventory reflects accurate stock levels and prevents shortag
 **Confirmation**
 
 ***<u>Success</u>***
-- If the medicine information is already in the system, the system will prompt the storekeeper to enter
-quantity for adding.
-- If the medicine information is not in the system, the system will provide an interface to the storekeeper
-to add new medicine information.
-- If the storekeeper clicks the "cancel" button during the update process, the system will return to the
-main dashboard without saving changes.
-- If the storekeeper clicks the "confirm" button, the system will update the inventory records, generate a
-stock update log, and store the information in the system logs.
+- If the medicine information is already in the system, the system will prompt the storekeeper to enter quantity for adding.
+- If the medicine information is not in the system, the system will provide an interface to the storekeeper to add new medicine information.
+- If the storekeeper clicks the "cancel" button during the update process, the system will return to the main dashboard without saving changes.
+- If the storekeeper clicks the "confirm" button, the system will update the inventory records, generate a stock update log, and store the information in the system logs.
 
 ***<u>Failure</u>***
-- The storekeeper enters an invalid or negative quantity for the medicine. The system will display an error
-message, prompting the storekeeper to enter a valid quantity.
-- If the system encounters an error while trying to save the stock information(due to network issues or
-malfunction), it displays an error message.
+- The storekeeper enters an invalid or negative quantity for the medicine. The system will display an error message, prompting the storekeeper to enter a valid quantity.
+- If the system encounters an error while trying to save the stock information(due to network issues or malfunction), it displays an error message.
 ### 3.1.7 Certify Patients for Public Fund Collection
 As an **admin**, I want to certify patients who require financial assistance for treatment, so that they can collect public donations with an official certification from the institution.  
 
