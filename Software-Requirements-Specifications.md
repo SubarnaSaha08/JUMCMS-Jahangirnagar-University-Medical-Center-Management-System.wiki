@@ -25,6 +25,8 @@ Prepared by:
 
 August 31, 2023
 
+[Download it as PDF](Resources/Documents/Software-Requirements-Specifications_JUMCMS.pdf)
+
 </div>
 
 # 1 Introduction
