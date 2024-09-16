@@ -449,6 +449,8 @@ As a **lab technician**, I want to submit the prepared lab report, so that the r
 As a lab technician, I want to access the Seasonal Diseases Portal, so that I can view important information regarding current seasonal diseases and provide relevant guidance to patients.
 
 **Confirmation**
+
+
 ***<u>Success:</u>***
 - If the lab technician or patient initiates the process to visit the Seasonal Diseases Portal, the system will display a list of seasonal diseases relevant to the user’s location and the current time of year.
 - If the lab technician or patient selects a seasonal disease from the list, the system will show detailed
@@ -465,6 +467,8 @@ display an error message and suggest the user try again later.
 As a lab technician, I want to view ambulance information, so that I can quickly access details about available ambulances in case of emergencies or patient transportation needs.
 
 **Confirmation**
+
+
 ***<u>Success:</u>***
 - If the lab technician initiates the process to view ambulance information, the system will display a list of available ambulances, including details such as ambulance ID, location, availability status, and contact information.
 - If the lab technician filters the ambulance information by location, the system will present only the ambulances available within the selected area.
