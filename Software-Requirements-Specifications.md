@@ -335,6 +335,19 @@ As a **lab technician**, I want to reschedule a test appointment, so that I can 
 - If there is a system error during rescheduling, the system will display an error message to the lab technician.
 - If the lab technician cancels the rescheduling process, the system will revert to the previous screen without saving any changes.
 
+### 3.1.12 Submit Test Report
+<!--Submit Test Report Edited by Shabrina -->
+As a **lab technician**, I want to submit the prepared lab report, so that the report can be made available for the patient to review and download.
+#### Confirmation
+**<u>Success:</u>**
+- If the lab technician submits the report, the system will display a confirmation message indicating that the report has been successfully submitted.
+- If the lab technician submits the report, the system will update the status of the test report to “Ready”.
+- If the report is successfully submitted, the system will send an email notification to the patient informing them that the report is ready.
+- If the report is successfully submitted, the patient will be able to download the test report in PDF format.
+
+**<u>Failure:</u>**
+- If there is an error during the report submission process, the system will display an error message and the report will not be saved.
+
 ## 3.2 Non Functional Requirements
 
 ### 3.2.1 Security
