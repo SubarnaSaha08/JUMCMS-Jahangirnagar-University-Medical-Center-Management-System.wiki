@@ -29,6 +29,17 @@ August 31, 2023
 
 # 1 Introduction
 
+## 1.2 Intended Audience
+The Software Requirements Specification (SRS) for the Jahangirnagar University Medical Centre Management System is crafted to address the needs of a diverse group of stakeholders involved in the development, testing, management, and utilization of the system. The primary stakeholders include:
+
+* **Stakeholders and Hospital Management Authorities:** Responsible for system management.
+* **Project Developers:** Engaged in coding and implementation.
+* **Project Managers:** Overseeing the development process objectives, to effectively oversee the develop-ment and deployment process.
+* **End Users(Patients and Doctors):** Interacting with the user-end or patients and doctors.
+* **Project Testers:** Responsible for validating system functionality.
+* **Marketing Personnel:** Responsible for promoting the whole system.
+
+By addressing the specific needs of each group, this SRS aims to foster a shared understanding among all stakeholders involved in the development and utilization of the Jahangirnagar University Medical Centre Management System.
 
 ## 1.5 Risk Definition
 Risks are potential problems or uncertainties that could negatively impact the successful completion of this
