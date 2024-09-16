@@ -29,6 +29,15 @@ August 31, 2023
 
 # 1 Introduction
 
+## 1.1 Purpose
+This Software Requirements Specification (SRS) aims to give readers a thorough understanding of the **Jahangirnagar University Medical Centre Management System**. This SRS document describes how the
+system operates. For the medical administrators, staffs, doctors and patients who need to streamline and
+mechanize their manual processes regarding the medical center, the "Jahangirnagar University Medical Centre
+Management System" is a clinical management system that offers a comprehensive and systematic approach to
+simplify clinical tasks by automating various processes, including making appointments, prescribing patients,
+stock management and certifying fundraiser unlike traditional manual systems that require extensive manual
+handling and can be error-prone.
+
 ## 1.2 Intended Audience
 The Software Requirements Specification (SRS) for the Jahangirnagar University Medical Centre Management System is crafted to address the needs of a diverse group of stakeholders involved in the development, testing, management, and utilization of the system. The primary stakeholders include:
 
@@ -52,6 +61,24 @@ The Software Requirements Specification (SRS) for the JU Medical Center project 
 * **Marketing Personnel:** Marketing teams will refer to the SRS to accurately convey the system’s features and advantages, helping to promote the system effectively.
 
 In summary, this SRS ensures that all parties involved—stakeholders, developers, managers, end users, testers, and marketing personnel—have a clear and consistent understanding of the system’s requirements and objectives. This clarity will aid in the smooth development, testing, management, and communication processes throughout the project lifecycle.
+
+## 1.4 Product Scope
+Currently, the Jahangirnagar University Medical Center operates using a manual system to manage its treat-
+ment processes. Upon arrival, patients must book an appointment at the reception to consult with a doctor,
+and these appointments are logged manually in physical files. The details of patients’ diagnosed symptoms,
+related diseases, and other essential medical information are also recorded manually and stored in register
+books. Ambulance services, bed bookings, patient referrals, and all other critical tasks are similarly handled
+through manual processes.
+This manual system places a significant burden on the medical center’s management, requiring considerable
+effort to maintain accurate and up-to-date records for students and staff. These records are vulnerable to
+various risks, including damage from fire, insects, and natural disasters, as well as potential data loss due to
+misplacement. Additionally, the limited storage capacity for physical files further complicates manual record-
+keeping.
+To address these challenges, we propose the development of a standalone application designed to manage
+the core functions of the Jahangirnagar University Medical Center Management System. This system aims
+to digitalize existing processes, ensuring more efficient and secure management of patient information, and
+reducing the risks associated with manual record-keeping. By transitioning to a digital platform, the medical
+center will be better equipped to handle its operations with improved accuracy, security, and efficiency.
 
 ## 1.5 Risk Definition
 Risks are potential problems or uncertainties that could negatively impact the successful completion of this
@@ -176,6 +203,30 @@ of financial help.
 - Ensuring all input data is validated and sanitized to prevent SQL injection, cross-site scripting (XSS), and other injection attacks.
 - Implementation of secure session management practices, including timeouts and invalidation after inactivity.
 
+## 2.5 Assumptions
+### 2.5.1 Medical Staff Training
+It is assumed that all medical personnel, including doctors, nurses, and administrative staff, will have undergone
+sufficient training on the system’s functionalities. This will ensure efficient and accurate use of the system’s
+modules, reducing user error.
+### 2.5.2 Server Availability
+The system is dependent on continuous server availability. It is assumed that the server hosting the JUMCMS
+will be running at all times with minimal downtime. Proper server monitoring and maintenance will be
+implemented to ensure optimal performance and uptime.
+### 2.5.3 Stable Internet Connection
+Users are assumed to have access to a reliable and stable internet connection to interact with the system
+seamlessly. A minimum internet speed threshold will be recommended to ensure smooth operation and prevent
+interruptions during data transfer or system updates.
+### 2.5.4 Regular Data Backups
+It is assumed that routine data backups will be scheduled and executed to safeguard against accidental data
+loss. These backups will be performed automatically by the system and stored in a secure off-site location,
+ensuring data integrity in case of system failures or security breaches.Chapter 2: Overall Description
+### 2.5.5 System Compatibility
+The system will be compatible with common modern web browsers and operating systems. It is assumed that
+users will access the system through supported platforms to ensure consistent user experience and functionality.
+### 2.5.6 Security Protocols
+It is assumed that all necessary security measures, such as encryption, authentication, and role-based access
+controls, will be in place to ensure the safety and privacy of patient data, as well as compliance with relevant
+regulations.
 # 3 Requirements
 ## 3.1 Functional Requirements
 ### 3.1.1 Sign Up
