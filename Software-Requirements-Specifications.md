@@ -25,7 +25,7 @@ Prepared by:
 
 August 31, 2023
 
-[Download it as PDF](Resources/Documents/Software-Requirements-Specifications_JUMCMS.pdf)
+[Download it as PDF](https://github.com/SubarnaSaha08/JUMCMS-Jahangirnagar-University-Medical-Center-Management-System/raw/main/Resources/Documents/Software%20Requirements%20Specifications_JUMCMS.pdf)
 
 </div>
 
