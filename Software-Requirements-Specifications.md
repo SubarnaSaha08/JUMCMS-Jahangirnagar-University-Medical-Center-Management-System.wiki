@@ -181,8 +181,10 @@ of financial help.
 ### 3.1.1 Sign Up
 <!-- Sign Up Edited by Sudipta -->
 As a **User**,  I want to create an account in the system, so that I become a registered user in the system.
-#### Confirmation
-**<u>Success:</u>**
+ 
+ **Confirmation**
+
+***<u>Success:</u>***
 - If all the required information is correctly filled out and valid, the system will successfully submit account
 creation form to the admin.
 - If admin verifies the account, the system will automatically send a verification link to the user’s provided
@@ -190,7 +192,7 @@ email address.
 - If the user verifies the email address, the system shows “Verification complete” and displays the option
 to log in.
 
-**<u>Failure:</u>**
+***<u>Failure:</u>***
 - If any of the required information is missing after submitting the account creation form, the system will
 show the message “Please enter the required information first” and highlight the specific information that
 is missing.
@@ -209,8 +211,10 @@ strengthen it and provide real-time feedback on password strength.
 <!-- Dispense Medicines Edited by Sudipta -->
 As a **storekeeper,** I want to dispense prescribed medicines to patients, so that patients can
 receive the correct medications efficiently and on time.
-#### Confirmation:
-**<u>Success:</u>**
+
+**Confirmation**
+
+***<u>Success:</u>***
 - If the patient is registered in the system, the patient’s prescription will be available on the storekeeper’s
 dashboard and automatically loaded to the system for dispensing.
 - If the medicines are available, the storekeeper confirms the availability by selecting the medicines and
@@ -219,7 +223,7 @@ preparing them for dispatch.
 - If the storekeeper clicks the dispatch button, the system will generate a record and add it to the system
 logs. Also, the system updates the inventory.
 
-**<u>Failure:</u>**
+***<u>Failure:</u>***
 - If the patient is not registered in the system, the system will allow the storekeeper to enter medicine
 names manually.
 - If the medicines are not available in the inventory, the storekeeper records the unavailable medicines in
@@ -228,8 +232,10 @@ the system
 ### 3.1.6 Update Stock Information
 As a **storekeeper**, I want to update the stock information after dispensing or receiving new sup-
 plies, so that the inventory reflects accurate stock levels and prevents shortages or overstocking.
-#### Confirmation:
-**<u>Success</u>**
+
+**Confirmation**
+
+***<u>Success</u>***
 - If the medicine information is already in the system, the system will prompt the storekeeper to enter
 quantity for adding.
 - If the medicine information is not in the system, the system will provide an interface to the storekeeper
@@ -239,7 +245,7 @@ main dashboard without saving changes.
 - If the storekeeper clicks the "confirm" button, the system will update the inventory records, generate a
 stock update log, and store the information in the system logs.
 
-**<u>Failure</u>**
+***<u>Failure</u>***
 - The storekeeper enters an invalid or negative quantity for the medicine. The system will display an error
 message, prompting the storekeeper to enter a valid quantity.
 - If the system encounters an error while trying to save the stock information(due to network issues or
@@ -247,9 +253,9 @@ malfunction), it displays an error message.
 ### 3.1.7 Certify Patients for Public Fund Collection
 As an **admin**, I want to certify patients who require financial assistance for treatment, so that they can collect public donations with an official certification from the institution.  
 
-#### Confirmation:
+**Confirmation**
 
-<u>**Success:**</u>
+<u>***Success:***</u>
 - If the admin clicks the "Certify Patient" button, the system will provide a textbox to enter the patient’s ID.
 - If the admin doesn't have the patient’s ID, they can use the search option to find the patient by name or other identifiers.
 - If the patient is registered in the system, the system will display their full medical treatment records, including diagnostic details, treatment plans, and associated costs.
@@ -267,7 +273,7 @@ As an **admin**, I want to certify patients who require financial assistance for
   - The system will redirect the admin to the main dashboard.
 - After generating the certification, the admin will have an option to print the certification directly from the system.
 
-<u>**Failure:**</u>
+<u>***Failure:***</u>
 - If the admin clicks "Cancel," the system will return to the main dashboard without saving any changes.
 - If the patient is not found in the system, an error message "Patient not registered" will be displayed, and the admin can either enter the patient’s details manually or register the patient.
 - If the certification fails to generate due to system issues, an error message will appear, prompting the admin to retry or contact support.
@@ -276,9 +282,9 @@ As an **admin**, I want to certify patients who require financial assistance for
 ### 3.1.8 Publish Information and Preventive Measures for Seasonal Diseases
 As an **admin**, I want to publish information and preventive measures related to seasonal diseases, so that patients and the public can stay informed and reduce the impact of these diseases.  
 
-#### Confirmation:
+**Confirmation**
 
-<u>**Success:**</u>
+<u>***Success:***</u>
 - If the admin clicks the "Create Post" button, the system will provide options to create a blog post, upload a poster, or embed a video.
 - If the admin selects the Blog Post option, the system will display a rich-text editor where the admin can draft and format the content.
 - If the admin selects the Poster or Video option, the system will provide a file upload feature where the admin can upload a poster image or video file.
@@ -286,51 +292,53 @@ As an **admin**, I want to publish information and preventive measures related t
 - If the content is created or uploaded, the system will prompt the admin to categorize the post by disease type (e.g., Dengue, Influenza) and select relevant tags (e.g., prevention tips, symptoms, treatment).
 - If the admin clicks the "Publish" button, the content will be made visible on the health center’s public dashboard and through other communication channels.
 
-<u>**Failure:**</u>
+<u>***Failure:***</u>
 - If the admin clicks the "Cancel" button, the system will discard any unsaved changes and return to the main dashboard.
 
 ### 3.1.9 Make Appointment for Visiting Doctors
 As a **patient**, I want to schedule an appointment with a doctor, so that I can receive medical consultation at a convenient time.  
 
-#### Confirmation:
+**Confirmation**
 
-<u>**Success:**</u>
+<u>***Success:***</u>
 - If the patient clicks "Make Appointment," the system will display available doctors and their time slots.
 - The system will allow the patient to select a doctor, choose an available time, and confirm the appointment.
 - If the patient selects a time slot, the system will send a confirmation message via email or SMS with the appointment details.
 - The system will update the doctor’s schedule and prevent overlapping appointments.
 
-<u>**Failure:**</u>
+<u>***Failure:***</u>
 - If the patient clicks "cancel" during the process, the system will return to the main dashboard without saving any information.
 - If the patient clicks "confirm," the appointment will be added to the system records and displayed in the patient's dashboard for future reference.
 
 ### 3.1.10 Collect Test Reports and Prescriptions
 As a **patient**, I want to access my test reports and prescriptions online, so that I can easily view and download my medical information.  
 
-#### Confirmation:
+**Confirmation**
 
-<u>**Success:**</u>
+<u>***Success:***</u>
 - If the patient clicks "View Reports & Prescriptions," the system will display a list of available test reports and prescriptions based on their medical records.
 - The system will allow the patient to select and download the desired reports or prescriptions in PDF format.
 - If a test report or prescription is not yet available, the system will display a message indicating the expected availability date.
 - The system will send a notification to the patient when new test reports or prescriptions are added.
 
-**<u>Failure:</u>**
+***<u>Failure:</u>***
 - If the patient clicks "cancel," the system will return to the main dashboard without taking any action.
 - If the patient clicks "confirm" after selecting a report or prescription, the document will be downloaded, and the system will log the activity.
 
 ### 3.1.11 Reschedule test appointments
 <!--Reschedule test appointments Edited by Shabrina -->
 As a **lab technician**, I want to reschedule a test appointment, so that I can ensure the patient receives their test at a more convenient time if needed.
-#### Confirmation
-**<u>Success:</u>**
+
+**Confirmation**
+
+***<u>Success:</u>***
 - If the lab technician initiates the reschedule process, the system will display available time slots.
 - If the lab technician selects a new time and confirms the reschedule, the system will update the appoint- ment in the database.
 - If the appointment is successfully rescheduled, the system will send a confirmation email to the patient with the new appointment details.
 - If the appointment is successfully rescheduled, the system will update the lab’s schedule to reflect the new appointment time.
 - If the appointment is successfully rescheduled, the system will maintain an audit trail, recording the original and new appointment details, as well as the identity of the lab technician.
 
-**<u>Failure:</u>**
+***<u>Failure:</u>***
 - If the lab technician attempts to reschedule but the time slots are unavailable, the system will display an error message.
 - If there is a system error during rescheduling, the system will display an error message to the lab technician.
 - If the lab technician cancels the rescheduling process, the system will revert to the previous screen without saving any changes.
@@ -338,14 +346,16 @@ As a **lab technician**, I want to reschedule a test appointment, so that I can 
 ### 3.1.12 Submit Test Report
 <!--Submit Test Report Edited by Shabrina -->
 As a **lab technician**, I want to submit the prepared lab report, so that the report can be made available for the patient to review and download.
-#### Confirmation
-**<u>Success:</u>**
+
+**Confirmation**
+
+***<u>Success:</u>***
 - If the lab technician submits the report, the system will display a confirmation message indicating that the report has been successfully submitted.
 - If the lab technician submits the report, the system will update the status of the test report to “Ready”.
 - If the report is successfully submitted, the system will send an email notification to the patient informing them that the report is ready.
 - If the report is successfully submitted, the patient will be able to download the test report in PDF format.
 
-**<u>Failure:</u>**
+***<u>Failure:</u>***
 - If there is an error during the report submission process, the system will display an error message and the report will not be saved.
 
 ## 3.2 Non Functional Requirements
