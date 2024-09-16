@@ -29,6 +29,33 @@ August 31, 2023
 
 # 1 Introduction
 
+
+## 1.5 Risk Definition
+Risks are potential problems or uncertainties that could negatively impact the successful completion of this
+project. Identifying and documenting risks in the system is essential to anticipate challenges and plan mitiga-
+tion strategies. Some risks associated with this system include:
+### 1.5.1 Technical Risks
+The system may encounter performance bottlenecks if a large number of concurrent users access the appoint-
+ment scheduling and medical report retrieval features. In the system codebase, reliance on third-party libraries
+and tools may introduce risks if those dependencies become outdated or unsupported.
+### 1.5.2 Security Risks
+The system deals with sensitive medical information, so there is a risk of data breaches if proper security
+measures are not implemented. The need for different access levels for doctors, admins, and patients poses a
+risk if role-based access control is not properly enforced, potentially leading to unauthorized access.
+### 1.5.3 Usability Risks
+Although the system aims to have an intuitive interface, there is a risk that some users, especially those not
+highly technical, may find the system difficult to use. Storekeepers and lab technicians might make mistakes
+when inputting data into stock information and test reports.
+### 1.5.4 Operational Risks
+The system may experience downtime due to server issues, impacting critical functionalities like appointment
+scheduling, prescription access, and emergency services.
+### 1.5.5 Compliance and regulatory risks
+The system must comply with healthcare regulations regarding the handling of medical data. Failing to meet
+these regulations could result in legal consequences.
+### 1.5.6 Maintenance and Support Risks
+The system will require ongoing maintenance and updates to fix bugs and patch security vulnerabilities, which
+could be resource intensive.
+
 # 2 Overall Description
 
 ## 2.1 User Classes and Characteristics
@@ -132,9 +159,7 @@ of financial help.
 ## 3.1 Functional Requirements
 ### 3.1.1 Sign Up
 <!-- Sign Up Edited by Sudipta -->
-As a **User**, 
-I want to create an account in the system,
-so that I become a registered user in the system.
+As a **User**,  I want to create an account in the system, so that I become a registered user in the system.
 #### Confirmation
 **<u>Success:</u>**
 - If all the required information is correctly filled out and valid, the system will successfully submit account
@@ -159,6 +184,45 @@ inline message explaining the correct format.
 - If the password does not meet the system’s requirements. The system will display a message on how to
 strengthen it and provide real-time feedback on password strength.
 
+### 3.1.5 Dispense Medicines to Patients
+<!-- Dispense Medicines Edited by Sudipta -->
+As a **storekeeper,** I want to dispense prescribed medicines to patients, so that patients can
+receive the correct medications efficiently and on time.
+#### Confirmation:
+**<u>Success:</u>**
+- If the patient is registered in the system, the patient’s prescription will be available on the storekeeper’s
+dashboard and automatically loaded to the system for dispensing.
+- If the medicines are available, the storekeeper confirms the availability by selecting the medicines and
+preparing them for dispatch.
+- If the storekeeper clicks the cancel button, the system will be redirected to the storekeeper dashboard.
+- If the storekeeper clicks the dispatch button, the system will generate a record and add it to the system
+logs. Also, the system updates the inventory.
+
+**<u>Failure:</u>**
+- If the patient is not registered in the system, the system will allow the storekeeper to enter medicine
+names manually.
+- If the medicines are not available in the inventory, the storekeeper records the unavailable medicines in
+the system
+
+### 3.1.6 Update Stock Information
+As a **storekeeper**, I want to update the stock information after dispensing or receiving new sup-
+plies, so that the inventory reflects accurate stock levels and prevents shortages or overstocking.
+#### Confirmation:
+**<u>Success</u>**
+- If the medicine information is already in the system, the system will prompt the storekeeper to enter
+quantity for adding.
+- If the medicine information is not in the system, the system will provide an interface to the storekeeper
+to add new medicine information.
+- If the storekeeper clicks the "cancel" button during the update process, the system will return to the
+main dashboard without saving changes.
+- If the storekeeper clicks the "confirm" button, the system will update the inventory records, generate a
+stock update log, and store the information in the system logs.
+
+**<u>Failure</u>**
+- The storekeeper enters an invalid or negative quantity for the medicine. The system will display an error
+message, prompting the storekeeper to enter a valid quantity.
+- If the system encounters an error while trying to save the stock information(due to network issues or
+malfunction), it displays an error message.
 ### 3.1.7 Certify Patients for Public Fund Collection
 As an **admin**, I want to certify patients who require financial assistance for treatment, so that they can collect public donations with an official certification from the institution.  
 
