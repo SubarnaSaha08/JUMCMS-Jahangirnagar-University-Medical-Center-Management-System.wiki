@@ -319,6 +319,22 @@ As a **patient**, I want to access my test reports and prescriptions online, so 
 - If the patient clicks "cancel," the system will return to the main dashboard without taking any action.
 - If the patient clicks "confirm" after selecting a report or prescription, the document will be downloaded, and the system will log the activity.
 
+### 3.1.11 Reschedule test appointments
+<!--Reschedule test appointments Edited by Shabrina -->
+As a **lab technician**, I want to reschedule a test appointment, so that I can ensure the patient receives their test at a more convenient time if needed.
+#### Confirmation
+**<u>Success:</u>**
+- If the lab technician initiates the reschedule process, the system will display available time slots.
+- If the lab technician selects a new time and confirms the reschedule, the system will update the appoint- ment in the database.
+- If the appointment is successfully rescheduled, the system will send a confirmation email to the patient with the new appointment details.
+- If the appointment is successfully rescheduled, the system will update the lab’s schedule to reflect the new appointment time.
+- If the appointment is successfully rescheduled, the system will maintain an audit trail, recording the original and new appointment details, as well as the identity of the lab technician.
+
+**<u>Failure:</u>**
+- If the lab technician attempts to reschedule but the time slots are unavailable, the system will display an error message.
+- If there is a system error during rescheduling, the system will display an error message to the lab technician.
+- If the lab technician cancels the rescheduling process, the system will revert to the previous screen without saving any changes.
+
 ## 3.2 Non Functional Requirements
 
 ### 3.2.1 Security
