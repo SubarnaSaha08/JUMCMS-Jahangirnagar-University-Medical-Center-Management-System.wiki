@@ -445,6 +445,36 @@ As a **lab technician**, I want to submit the prepared lab report, so that the r
 ***<u>Failure:</u>***
 - If there is an error during the report submission process, the system will display an error message and the report will not be saved.
 
+### 3.1.13 Visit the Seasonal Diseases Portal
+As a lab technician, I want to access the Seasonal Diseases Portal, so that I can view important information regarding current seasonal diseases and provide relevant guidance to patients.
+
+**Confirmation**
+***<u>Success:</u>***
+- If the lab technician or patient initiates the process to visit the Seasonal Diseases Portal, the system will display a list of seasonal diseases relevant to the user’s location and the current time of year.
+- If the lab technician or patient selects a seasonal disease from the list, the system will show detailed
+information including symptoms, treatment options, and preventive measures.
+- If the user navigates to the "Resources" section, the system will display downloadable educational materials, such as brochures and infographics, on seasonal diseases.
+- If the lab technician or patient accesses a vaccination schedule or prevention tips related to a specific seasonal disease, the system will present up-to-date guidance and recommendations.
+- If the user searches for a specific seasonal disease, the system will retrieve and display relevant information, allowing the user to explore detailed resources.
+
+***<u>Failure:</u>***
+- If the system is unable to access the Seasonal Diseases Portal due to network or server issues, it will
+display an error message and suggest the user try again later.
+
+### 3.1.14 View Ambulance Information
+As a lab technician, I want to view ambulance information, so that I can quickly access details about available ambulances in case of emergencies or patient transportation needs.
+
+**Confirmation**
+***<u>Success:</u>***
+- If the lab technician initiates the process to view ambulance information, the system will display a list of available ambulances, including details such as ambulance ID, location, availability status, and contact information.
+- If the lab technician filters the ambulance information by location, the system will present only the ambulances available within the selected area.
+- If the lab technician selects an ambulance from the list, the system will display additional details such as the ambulance type (basic life support, advanced life support), driver contact, and estimated time to reach the facility or patient.
+- If the lab technician views an ambulance’s real-time location, the system will display the current GPS coordinates on a map.
+- The system will log the lab technician’s action of viewing ambulance information for audit purposes.
+
+***<u>Failure:</u>***
+- If the system is unable to retrieve ambulance information due to network or server issues, it will display an error message and suggest retrying.
+- If no ambulances are available in the selected location, the system will notify the lab technician and provide alternate contact information for nearby emergency services.
 ## 3.2 Non Functional Requirements
 
 ### 3.2.1 Security
