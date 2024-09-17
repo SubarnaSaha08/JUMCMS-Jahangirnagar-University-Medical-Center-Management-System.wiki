@@ -13,14 +13,14 @@ Sphinx is a Python-based tool used to create intelligent and beautiful documenta
 - Follow the prompts to configure your documentation structure.
 - Once set up, you can generate documentation by running:
    make html
-## 4. -Features of Sphinx
+## 4. Features of Sphinx
 Sphinx comes with a wide range of features that make it an excellent tool for documenting Python projects:
-- Automatic API Documentation: Sphinx can generate API documentation directly from your code using autodoc extensions.
-- Multiple Output Formats: It supports generating documentation in formats like HTML, PDF, LaTeX, ePub, and more.
-- Extensibility: Sphinx has numerous extensions, including support for versioning, search functionality, and even code examples.
-- ReStructuredText: Sphinx uses reStructuredText (reST), a simple yet powerful markup language for writing documentation.
-- Cross-referencing: Sphinx allows for easy cross-referencing between code and documentation elements.
-- Beautiful Output: Sphinx produces visually appealing and professional-looking documentation.
+- **Automatic API Documentation:** Sphinx can generate API documentation directly from your code using autodoc extensions.
+- **Multiple Output Formats:** It supports generating documentation in formats like HTML, PDF, LaTeX, ePub, and more.
+- **Extensibility: **Sphinx has numerous extensions, including support for versioning, search functionality, and even code examples.
+- **reStructuredText**: Sphinx uses reStructuredText (reST), a simple yet powerful markup language for writing documentation.
+- **Cross-referencing:** Sphinx allows for easy cross-referencing between code and documentation elements.
+- **Beautiful Output:** Sphinx produces visually appealing and professional-looking documentation.
 ## 5. Why We Are Choosing Sphinx Over Doxygen
 While both Sphinx and Doxygen are excellent documentation tools, Sphinx is better suited for our project due to the following reasons:
 -Python-centric: Sphinx is designed primarily for Python projects, making it more aligned with our development environment.
