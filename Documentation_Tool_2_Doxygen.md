@@ -29,9 +29,8 @@ This will generate a Doxyfile (configuration file) in the current directory.
 
 **Configure the Doxyfile:** Open the Doxyfile in any text editor and modify parameters like project name, version, source code directory, and output formats.
 
-**Generate Documentation:** Once the Doxyfile is configured, run the following command to generate documentation:
+**Generate Documentation:** Once the Doxyfile is configured, run the following command to generate documentation.
 
-doxygen Doxyfile
 **View Output:** The output, such as HTML files, will be generated in the designated output directory specified in the configuration file. You can view HTML documentation by opening the index.html file in a web browser.
 
 ## 4. Pros of Doxygen
