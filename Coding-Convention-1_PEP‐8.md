@@ -94,14 +94,14 @@ y = x+ 2
 - Variables, functions, and methods should use **lowercase with underscores**: `my_function()`.
 - Class names should use **CamelCase**: `MyClass`.
 - Constants should be written in **all uppercase with underscores**: `MAX_VALUE`.
-- Private methods and variables should start with a **single underscore**: `_private_method()`.
 - Avoid using **single-character names** except for counters or iterators (e.g., `i`, `n`).
+- `magic` objects or attributes that live in user-controlled namespaces use both starting and trailing double underscores (e.g., __init__, __import__ or __file__). They should be used only as documented.
 
 ## 7. Access Modifiers
 There are no specific conventions for access modifiers in PEP-8. Access modifiers in Python are based on naming conventions, not explicit keywords. Here's the general convention:
-- **Public**: Use a leading underscore (e.g., `_my_variable`).
-- **Protected**: Use a double leading underscore (e.g., `__my_variable`).
-- **Private**: Use a double leading and trailing underscore (e.g., `__my_variable__`).
+- **Public**: Don't use any leading underscores (e.g., `my_variable`).
+- **Protected**: Use a leading underscore (e.g., `_my_variable`).
+- **Private**: Use double leading underscore (e.g., `__my_variable`).
 
 ## 8. Blank Lines
 - **Top-level function and class definitions** should be surrounded by **two blank lines**.
@@ -155,7 +155,7 @@ def my_function(arg1: int, arg2: str) -> None:
 
 - **Overemphasis on Style**: Focusing heavily on following PEP 8 might sometimes lead to an overemphasis on code style rather than on actual functionality, potentially diverting attention from more critical aspects of development.
 
-5. **Increased Overhead for Small Projects**: For very small projects or scripts, the overhead of strictly following PEP 8 conventions might seem excessive compared to the benefits, especially if the project is not intended for long-term maintenance.
+- **Increased Overhead for Small Projects**: For very small projects or scripts, the overhead of strictly following PEP 8 conventions might seem excessive compared to the benefits, especially if the project is not intended for long-term maintenance.
 
 # References
 Following can be used to learn more about the coding convention:
