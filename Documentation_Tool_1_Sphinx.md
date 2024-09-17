@@ -17,7 +17,7 @@ Sphinx is a Python-based tool used to create intelligent and beautiful documenta
 Sphinx comes with a wide range of features that make it an excellent tool for documenting Python projects:
 - **Automatic API Documentation:** Sphinx can generate API documentation directly from your code using autodoc extensions.
 - **Multiple Output Formats:** It supports generating documentation in formats like HTML, PDF, LaTeX, ePub, and more.
-- **Extensibility: **Sphinx has numerous extensions, including support for versioning, search functionality, and even code examples.
+- **Extensibility:** Sphinx has numerous extensions, including support for versioning, search functionality, and even code examples.
 - **reStructuredText**: Sphinx uses reStructuredText (reST), a simple yet powerful markup language for writing documentation.
 - **Cross-referencing:** Sphinx allows for easy cross-referencing between code and documentation elements.
 - **Beautiful Output:** Sphinx produces visually appealing and professional-looking documentation.
