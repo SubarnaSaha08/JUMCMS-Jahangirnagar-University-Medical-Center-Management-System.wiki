@@ -1,5 +1,5 @@
 ## Date and Time
-September 5, 2023, 11:30 AM
+September 5, 2024, 11:30 AM
 ## Location
 Offline, JU CSE Lab- 203
 ## Meeting Chair
