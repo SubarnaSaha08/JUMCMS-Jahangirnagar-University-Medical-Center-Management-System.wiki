@@ -1,5 +1,5 @@
 ## Date and Time
-September 12, 2023, 10:30 PM
+September 12, 2024, 10:30 PM
 ## Location
 Google Meet
 ## Meeting Chair
