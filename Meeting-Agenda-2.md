@@ -5,7 +5,7 @@ Google Meet
 ## Meeting Chair
 Subarna Saha
 ## Note Taker
-Hasan Al Mamun
+Sudipta Singha
 ## Reminders
 * We are working on a project based named JU Medical Center Management System.
 * We have assigned tasks to the team members to research about documentation tools and coding standards.
