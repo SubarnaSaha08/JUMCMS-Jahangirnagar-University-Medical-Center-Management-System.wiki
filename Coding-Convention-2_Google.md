@@ -225,6 +225,7 @@ Two blank lines between top-level definitions, be they function or class definit
 Blank lines need not be anchored to the definition. For example, related comments immediately preceding function, class, and method definitions can make sense. Consider if your comment might be more useful as part of the docstring.
 
 ## Whitespace
+
 Follow standard typographic rules for the use of spaces around punctuation.
 
 No whitespace inside parentheses, brackets or braces.
@@ -258,7 +259,7 @@ print(x, y)
     Typical usage example:
 
     foo = ClassFoo()
-bar = foo.FunctionBar()
+     bar = foo.FunctionBar()
     """
     ```
 
