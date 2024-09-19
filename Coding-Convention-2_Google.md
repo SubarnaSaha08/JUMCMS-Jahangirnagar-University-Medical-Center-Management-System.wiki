@@ -1,5 +1,7 @@
 # Python coding style
 
+This style guide report is based on <a href="https://google.github.io/styleguide/pyguide.html"> Google Python Style Guide</a> . Here are the key points:
+
 ## Imports
 Use import statements for packages and modules only, not for individual types, classes, or functions.
 
