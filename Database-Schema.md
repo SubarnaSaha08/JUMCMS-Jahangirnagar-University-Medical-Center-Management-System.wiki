@@ -1,4 +1,4 @@
-## Author
+## Author(s)
 ``Subarna Saha``, ``Sudipta Singha`` and ``Hasan Al Mamun``
 
 ## Introduction
