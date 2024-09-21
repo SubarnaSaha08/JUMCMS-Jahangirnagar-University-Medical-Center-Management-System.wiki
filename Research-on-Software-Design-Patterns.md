@@ -89,6 +89,55 @@ Django's admin interface is directly tied to the Model component, making it easy
 
 # Entity Boundary Control (EBC)
 
+The **Entity-Boundary-Control (EBC)** pattern is an architectural pattern primarily used in object-oriented design to improve the separation of concerns in software systems. It is widely used in business applications to structure components for maintainability, scalability, and testing. This pattern divides the system into three main components: **Entities, Boundaries, and Controllers**.
+
+Here’s a breakdown of the EBC pattern:
+
+## Entities:
+
+* Entities represent the core business logic or data structures of the system. They encapsulate data and behavior related to the business domain.  
+* They typically don't depend on other system components like user interfaces or databases.  
+* Examples: Customer, Order, Product, etc.
+
+## Boundaries:
+
+* Boundaries are responsible for handling interactions between the system and external actors (such as users or other systems).  
+* They define how data enters and leaves the system. This can be through APIs, user interfaces, or any external input/output mechanisms.  
+* Boundaries are often designed to shield the core entities from external complexities.  
+* Examples: UI forms, REST controllers, API gateways, etc.
+
+## Controllers:
+
+* Controllers manage the flow of the application by coordinating interactions between entities and boundaries.  
+* They contain logic for invoking operations on entities and handling responses to boundaries.  
+* Controllers should not contain business logic themselves but delegate to entities or services.  
+* Examples: Business logic controllers, service controllers, or workflow engines.
+
+## Pros
+
+* **Less Coupling:** Components don’t depend on each other directly, making it easier to change or fix parts of the system without affecting everything else.  
+    
+* **Easier to Expand:** You can add new features or components without disrupting the existing ones.  
+    
+* **Flexible:** You can easily add or change how events are handled without messing with the main logic of the application.  
+    
+* **Works in the Background:** Events can be processed without making the user wait, which can make the app feel faster.  
+    
+* **Clear Flow:** The way data and actions move through the system can be easier to follow, especially in complex setups.
+
+## Cons
+
+* **More Complex:** Setting up an event system can make the overall system more complicated, especially for smaller projects.  
+    
+* **Harder to Debug:** It can be tough to track down issues since events might not follow a straightforward path.  
+    
+* **Extra Work:** Sometimes, handling events can slow things down a bit, depending on how it's set up.  
+    
+* **Too Many Events:** If not designed well, you might end up with too many events, which can make the system confusing.  
+    
+* **Dependency on Events:** Even though components are loosely connected, they might still rely too much on specific events, which can limit flexibility.
+
+
 
 # Decision about selection of design pattern
 
