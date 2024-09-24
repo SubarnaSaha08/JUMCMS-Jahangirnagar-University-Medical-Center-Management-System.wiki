@@ -447,6 +447,7 @@ As a **patient**, I want to schedule an appointment with a doctor or for a lab t
   - Confirm the selected appointment (either for a doctor or lab test).
 - If the patient selects a time slot, the system will send a confirmation message via email or SMS with the appointment details (for both doctor and lab test appointments).
 - The system will update the doctor's or lab's schedule and prevent overlapping appointments.
+
 <u>***Failure:***</u>
 
 - If the patient tries to schedule an appointment but all available time slots are already booked, the system will display a message: "No available time slots. Please choose another doctor, lab test, or date."
