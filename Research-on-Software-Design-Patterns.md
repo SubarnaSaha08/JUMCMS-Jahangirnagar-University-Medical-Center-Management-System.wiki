@@ -165,6 +165,11 @@ Axon Framework (Java): A comprehensive framework for implementing CQRS and event
 - **NServiceBus (C#):** A service bus that supports CQRS and event-driven architectures.
 - **Eventuate.io:** A platform that provides CQRS and event sourcing infrastructure for microservices.
 
+## How CQRS Can Benefit the Django Framework
+CQRS can offer valuable benefits when integrated into the Django framework, especially for applications that require high scalability and complex business logic. By separating the read and write operations, Django applications can be optimized for performance in scenarios where read-heavy or write-heavy workloads exist. Django's ORM (Object-Relational Mapping) makes it easy to manage models, but as the application grows, keeping queries efficient can become challenging. CQRS allows developers to design read models tailored specifically for querying data, bypassing the constraints of the write models, leading to more efficient data retrieval.
+
+Additionally, in Django, where large-scale systems often need to handle diverse interactions (e.g., API consumers, front-end applications, etc.), CQRS helps by ensuring that each interaction is handled by a properly optimized model. By adopting CQRS in a Django project, developers can also leverage Django's ecosystem to independently scale read and write services, providing better performance and maintainability in large-scale applications.
+
 # Entity Boundary Control (EBC)
 
 The **Entity-Boundary-Control (EBC)** pattern is an architectural pattern primarily used in object-oriented design to improve the separation of concerns in software systems. It is widely used in business applications to structure components for maintainability, scalability, and testing. This pattern divides the system into three main components: **Entities, Boundaries, and Controllers**.
@@ -215,10 +220,7 @@ Here’s a breakdown of the EBC pattern:
     
 * **Dependency on Events:** Even though components are loosely connected, they might still rely too much on specific events, which can limit flexibility.
 
-## How CQRS Can Benefit the Django Framework
-CQRS can offer valuable benefits when integrated into the Django framework, especially for applications that require high scalability and complex business logic. By separating the read and write operations, Django applications can be optimized for performance in scenarios where read-heavy or write-heavy workloads exist. Django's ORM (Object-Relational Mapping) makes it easy to manage models, but as the application grows, keeping queries efficient can become challenging. CQRS allows developers to design read models tailored specifically for querying data, bypassing the constraints of the write models, leading to more efficient data retrieval.
 
-Additionally, in Django, where large-scale systems often need to handle diverse interactions (e.g., API consumers, front-end applications, etc.), CQRS helps by ensuring that each interaction is handled by a properly optimized model. By adopting CQRS in a Django project, developers can also leverage Django's ecosystem to independently scale read and write services, providing better performance and maintainability in large-scale applications.
 
 # Decision about selection of design pattern
 
