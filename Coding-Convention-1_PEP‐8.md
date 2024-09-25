@@ -1,11 +1,17 @@
 # Author
 `Subarna Saha` and `Shabrina Akter Shahana`
 
-# PEP-8 Package Installation
-The pep8 package can be used to check for PEP-8 incompatibility in your Python code and suggest changes to make it follow the PEP-8 guidelines. You can install the pep8 module using pip by running the following command:
-```python
-pip install pep8
-```
+# Set Up PEP 8 Compliance
+One can ensure that the Python code adheres to PEP 8 guidelines for readability and consistency by using **flake8**.
+1. Install flake8 (or another linter):
+   ```bash
+   pip install flake8
+   ```
+
+2. Check if this project follows pep-8 guidelines:
+   ```bash
+   flake8 .
+   ```
 # Description of the Coding Convention
 **PEP 8** is the style guide for Python code, and it provides conventions for writing clean, readable Python code. Here's a summary of the basic conventions from PEP 8:
 
