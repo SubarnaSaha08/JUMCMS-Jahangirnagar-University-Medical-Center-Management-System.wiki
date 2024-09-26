@@ -1,5 +1,5 @@
-# What does Software Design Pattern mean?
-A software design pattern is a reusable fix for typical issues that arise during the program design process. It offers a common framework for organizing code, enhancing productivity, maintainability, and scalability. These patterns cater to distinct facets of software development. Developers are able to consistently and successfully handle particular design difficulties by adhering to these patterns.
+# What does Software Architecture Pattern mean?
+A software architecture pattern is a high-level, reusable solution to common structural problems in software system design. It defines how components of a system interact and are organized, guiding the overall structure and ensuring scalability, maintainability, and performance. Common architecture patterns include layered architecture, microservices, and event-driven architecture, each suited to different types of applications. By following these patterns, developers can create systems that are more efficient, modular, and easier to manage as they grow.
 
 # Model View Controller (MVC)
 ## Author
@@ -221,7 +221,7 @@ Here’s a breakdown of the EBC pattern:
 * **Dependency on Events:** Even though components are loosely connected, they might still rely too much on specific events, which can limit flexibility.
 
 
-# Decision about selection of design pattern
-We chose the **MVC design pattern** for our project which will be implemented using **Django** framework because it naturally aligns with Django's architecture, making it easier to manage the separation of concerns between the model, view, and controller layers. This structure simplifies the development and maintenance of web applications. Additionally, we plan to experiment with the **CQRS pattern** to optimize performance by separating read and write operations, enabling better scalability and handling of complex queries as the project grows. This combination offers both simplicity and flexibility for future expansion.
+# Decision about selection of Architecture pattern
+We chose the **MVC Architecture pattern** for our project which will be implemented using **Django** framework because it naturally aligns with Django's architecture, making it easier to manage the separation of concerns between the model, view, and controller layers. This structure simplifies the development and maintenance of web applications. Additionally, we plan to experiment with the **CQRS pattern** to optimize performance by separating read and write operations, enabling better scalability and handling of complex queries as the project grows. This combination offers both simplicity and flexibility for future expansion.
 
 
