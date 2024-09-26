@@ -98,7 +98,7 @@ y = x+ 2
 ```
 ## 6. Naming Conventions
 - Variables, functions, and methods should use **lowercase with underscores**: `my_function()`.
-- Class names should use **CamelCase**: `MyClass`.
+- Class names should use **PascalCase**: `MyClass`.
 - Constants should be written in **all uppercase with underscores**: `MAX_VALUE`.
 - Avoid using **single-character names** except for counters or iterators (e.g., `i`, `n`).
 - `magic` objects or attributes that live in user-controlled namespaces use both starting and trailing double underscores (e.g., __init__, __import__ or __file__). They should be used only as documented.
