@@ -17,11 +17,11 @@ Sphinx is a Python-based tool used to create intelligent and beautiful documenta
   python --version
   ```
 - Open a terminal or command prompt in the destination folder and run the following command to install **Sphinx**:
-  ```python
+  ```bash
   pip install sphinx
   ```
 - Make a folder named `docs` and enter to that folder using the commands:
-  ```python
+  ```bash
   mkdir docs
   cd docs
   ```
@@ -29,12 +29,14 @@ Sphinx is a Python-based tool used to create intelligent and beautiful documenta
   ```python
   sphinx-quickstart
   ```
-- To automatically generate documentation for your project's modules, run:
-
+- Go to the previous directory using the command:
+  ```bash
+  cd ..
+  ```
+  To automatically generate documentation for your project's modules, run:
   ```python
   sphinx-apidoc -o docs .
   ```
-
   This command generates `.rst` files for each module in your project, placing them in the docs directory. The `.` indicates that the current directory is the source of the Python modules.
 
 - Open Your `index.rst` File and add the word line `modules` one line after the line of code `:caption: Contents:`. Make sure that the modules line is indented correctly (usually with 4 spaces or a tab) to signify that it is part of the toctree.
@@ -45,15 +47,17 @@ Sphinx is a Python-based tool used to create intelligent and beautiful documenta
      # blank line
      modules # after inserting the new line
   ```
-- For Django applications, at the very start of the `conf.py` file, add the following lines to import necessary modules and set up the Python path:
+- At the very start of the `conf.py` file, add the following lines to import necessary modules and set up the Python path:
   ```python
   import os
   import sys
-  import django
   sys.path.insert(0, os.path.abspath(".."))
   ```
   Here, `import os` imports the operating system interface to interact with environment variables, `import sys` imports the system-specific parameters and functions and `sys.path.insert(0, os.path.abspath(".."))` adds the parent directory to the Python path.
-- Below the initial import statements, add the following lines to configure **Django** settings:
+- Add the following extensions in the `conf.py` file to use certain facilities of **Sphinx**:
+
+  `extensions = ["sphinx.ext.todo", "sphinx.ext.viewcode", "sphinx.ext.autodoc"]`
+- For Django applications, add the following lines to configure **Django** settings:
   ```python
   import django
   # Set the DJANGO_SETTINGS_MODULE environment variable
@@ -62,7 +66,7 @@ Sphinx is a Python-based tool used to create intelligent and beautiful documenta
   django.setup()
   ```
   Here, `import django` imports Django for setting it up, `os.environ["DJANGO_SETTINGS_MODULE"] = "django_project_name.settings"` sets the environment variable for Django settings module and finally `django.setup()` initializes Django, allowing the user to access Django models and functionality within the documentation.
-- Finally, to build the **HTML** version of your documentation, run:
+- Finally, to build the **HTML** version of your documentation enter to the `docs` folder and run:
   ```python
   ./make.bat html
   ```
