@@ -31,11 +31,11 @@ Google Meet
 ## Actions
 1. Research about the **Django’s Built-in Test Framework** design pattern, write a report about its features, detailed installation process, pros and cons.
 
-2. Research about the **Pytest** design pattern, write a report about its features, detailed installation process, pros and cons.
+2. Research about the **Pytest** tool, write a report about its features, detailed installation process, pros and cons.
 
-3. Research about the **TravisCI** design pattern, write a report about its features, detailed installation process, pros and cons.
+3. Research about the **TravisCI** tool, write a report about its features, detailed installation process, pros and cons.
 
-4. Research about the **CircleCI** design pattern, write a report about its features, detailed installation process, pros and cons.
+4. Research about the **CircleCI** tool, write a report about its features, detailed installation process, pros and cons.
 
 ## Assigned Members & Deadlines
 |Action|Member(s)|Deadline|
