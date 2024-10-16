@@ -29,7 +29,7 @@ Google Meet
 * Two **Continuous integration testing tools** will be considered for the project which are **Travis CI** and **CircleCI**. Both of them will be compared to find the most suitable one.
 
 ## Actions
-1. Research about the **Django’s Built-in Test Framework** design pattern, write a report about its features, detailed installation process, pros and cons.
+1. Research about the **Django’s Built-in Test Framework** tool, write a report about its features, detailed installation process, pros and cons.
 
 2. Research about the **Pytest** tool, write a report about its features, detailed installation process, pros and cons.
 
