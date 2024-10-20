@@ -58,6 +58,7 @@ Django provides two main classes for writing tests: `TestCase` and `SimpleTestCa
 
 2. **Organize the Tests**  
    Inside the `tests` directory, create an `__init__.py` file and separate test files for each component (e.g., `test_urls.py` for testing URLs).
+
    ![File structure of Django’s Built-in Test Framework](Resources/Images/Django_Built_in_Test_Framework/file_structure.png)
 
 
@@ -213,6 +214,8 @@ Django provides two main classes for writing tests: `TestCase` and `SimpleTestCa
    ```bash
    python manage.py test app_name
    ```
+   The image below illustrates how to run tests using Django's built-in test framework:
+
    ![Running tests using Django’s Built-in Test Framework](Resources/Images/Django_Built_in_Test_Framework/running_tests.png)
 
 ### Advantages
