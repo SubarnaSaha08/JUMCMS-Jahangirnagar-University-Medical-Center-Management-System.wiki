@@ -1,5 +1,5 @@
 ## Date and Time
-October 04, 2024, 10:00 PM
+October 20, 2024, 10:00 PM
 ## Location
 Google Meet
 ## Meeting Chair
