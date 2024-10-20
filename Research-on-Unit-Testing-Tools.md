@@ -242,13 +242,94 @@ Django provides two main classes for writing tests: `TestCase` and `SimpleTestCa
 
 
 # Pytest
-
 ## Author
+- Md Hasan Al Mamun
+- Saud Al Nahian
 ## Introduction
+Pytest is a popular Python testing framework that is designed to make writing and running tests easier. It supports writing simple unit tests, complex functional tests, and even more advanced forms of testing such as integration and end-to-end testing. Pytest is compatible with Python’s standard unittest module but offers more robust features, including test discovery, fixtures, and parametrization. Its minimalist syntax helps developers write clean, maintainable tests, making it a top choice for Python projects of all sizes.
 ## Feature
+- **Simple Syntax:** Pytest offers an easy and clean syntax. Test functions are written in a plain Python style, making them simple to create and read without the need for classes or specific setup methods.
+
+- **Automatic Test Discovery:** Pytest automatically discovers test files and functions based on the naming convention (i.e., functions prefixed with test_).
+
+- **Fixtures:** Pytest's fixtures are used for setting up and tearing down environments. They allow the reuse of code between different tests, making test preparation more structured.
+
+- **Parametrization:** With Pytest, you can run a single test with different sets of parameters using the @pytest.mark.parametrize decorator, enabling more extensive test coverage.
+
+- **Plugins:** Pytest supports a broad range of plugins that extend its functionality, such as pytest-cov for code coverage, pytest-django for Django projects, and pytest-xdist for parallel execution.
+
+- **Detailed Assertion Introspection:** Pytest provides informative error messages when assertions fail, allowing for quicker and easier debugging.
 ## Set Up Procedure
+### Install pytest
+pytest requires: Python 3.8+ or PyPy3.
+
+Run the following command in your command line:
+
+`pip install -U pytest`
+### Check that you installed the correct version:
+
+```python 
+$ pytest --version
+pytest 8.3.3 
+```
+
+### Create your first test
+Create a new file called test_sample.py, containing a function, and a test:
+```python
+# content of test_sample.py
+def func(x):
+    return x + 1
+
+
+def test_answer():
+    assert func(3) == 5
+```
+The test
+
+```python
+$ pytest
+=========================== test session starts ============================
+platform linux -- Python 3.x.y, pytest-8.x.y, pluggy-1.x.y
+rootdir: /home/sweet/project
+collected 1 item
+
+test_sample.py F                                                     [100%]
+
+================================= FAILURES =================================
+_______________________________ test_answer ________________________________
+
+    def test_answer():
+>       assert func(3) == 5
+E       assert 4 == 5
+E        +  where 4 = func(3)
+
+test_sample.py:6: AssertionError
+========================= short test summary info ==========================
+FAILED test_sample.py::test_answer - assert 4 == 5
+============================ 1 failed in 0.12s =============================
+```
 ## Advantages
+
+- **Minimalist Syntax:** Pytest’s syntax is clean and requires less boilerplate code compared to other testing frameworks.
+
+- **Powerful Fixtures:** The fixture mechanism is flexible and encourages reusable, modular test setups.
+
+- **Parametrization:** Pytest makes it easy to write multiple test cases with different inputs and expected outputs by using test parametrization.
+
+- **Rich Plugin Ecosystem:** Pytest has a wide range of plugins that allow for extended functionality, such as parallel test execution, integration with other tools, and test coverage measurement.
+
+- **Detailed and Helpful Reports:** Pytest provides highly detailed error messages when tests fail, which is incredibly helpful during debugging.
+
+- **Compatibility with Other Testing Frameworks:** Pytest works seamlessly with unittest and other Python testing tools, allowing it to be integrated into existing projects easily.
 ## Disadvantages
+
+- **Learning Curve for Advanced Features:** While Pytest is simple for writing basic tests, some of the more advanced features, such as fixtures and custom plugins, might be harder for beginners to grasp.
+
+- **Complexity in Large Projects:** As projects grow, organizing tests and fixtures across multiple files can become complex. Managing dependencies between fixtures may require careful design to avoid issues.
+
+- **Performance in Large Test Suites:** Running a large number of tests sequentially can slow down as test suites grow, though this can be mitigated using Pytest’s parallelization tools like pytest-xdist.
+
+
 
 
 # Decision about selection of Unit Testing Tool
