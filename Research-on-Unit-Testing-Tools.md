@@ -329,10 +329,10 @@ FAILED test_sample.py::test_answer - assert 4 == 5
 
 - **Performance in Large Test Suites:** Running a large number of tests sequentially can slow down as test suites grow, though this can be mitigated using Pytest’s parallelization tools like pytest-xdist.
 
-
-
-
 # Decision about selection of Unit Testing Tool
+After comparing **Django’s built-in test framework** and **Pytest** for our Django project, we chose to proceed with **Django's built-in framework**.
+
+The main reason is its seamless integration with Django's ecosystem, which provides built-in support for features like test client, fixtures, and database handling. This framework is optimized for testing Django-specific components such as models, views, and forms, making it easier for us to implement and maintain tests. Additionally, since it comes with Django by default, it avoids the need to configure and maintain an external testing tool, streamlining the development process. While Pytest offers flexibility and powerful features, we prioritized the simplicity and native support provided by Django’s framework to keep our unit testing aligned with Django’s conventions.
 
 ## References
 - [Unit Testing](https://www.geeksforgeeks.org/unit-testing-software-testing/)
