@@ -5,10 +5,10 @@ Travis CI is a Continuous Integration (CI) service used to build and test softwa
 #### **1. Simple syntax:** 
 Travis CI’s user-friendly YAML syntax requires fewer lines of configuration. Perfect for developers in small-to-midsize teams who need to maximize the impact of automation and quality control in minutes.<br> 
 
-<div style="border: 1px solid black; padding: 10px;">
-<pre>
+
 *Example*
-```yaml
+
+```
 language: python
 python:
   - "3.8"
@@ -17,8 +17,8 @@ install:
 script:
   - python3 pytest.py
 ```
-</pre>
-</div>
+
+
 
 #### **2. Build Matrix:** 
 Run unit and integration tests across any combination of environments for comprehensive automation and absolute quality.
@@ -106,8 +106,7 @@ The `.travis.yml` file defines the build configuration and the tasks Travis CI w
 
 Here’s an example of a basic `.travis.yml` file for a Python/Django project:
 
-<div style="border: 1px solid black; padding: 10px;">
-<pre>
+
 ```yaml
 language: python
 python:
@@ -121,22 +120,18 @@ install:
 script:
   - python manage.py test  # or pytest if you're using pytest
 ```
-</pre>
-</div>
+
 For other languages or frameworks, you can configure accordingly (e.g., JavaScript, Java, Ruby, etc.).
 
 #### 3. **Push `.travis.yml` to Your Repository**
 
 Once you have created your `.travis.yml` file, commit and push it to your repository:
-<div style="border: 1px solid black; padding: 10px;">
-<pre>
+
 ```bash
 git add .travis.yml
 git commit -m "Add Travis CI configuration"
 git push
 ```
-</pre>
-</div>
 
 #### 4. **Travis CI Build Process**
 
@@ -149,8 +144,7 @@ You can check the build status on the Travis CI dashboard for your repository or
 Travis CI can send you notifications when a build passes or fails. By default, it sends notifications via email, but you can configure it to use other services like Slack, or disable it altogether in your `.travis.yml` file.
 
 Here’s how you can set up notifications:
-<div style="border: 1px solid black; padding: 10px;">
-<pre>
+
 ```yaml
 notifications:
   email:
@@ -159,15 +153,13 @@ notifications:
     on_success: change  # Only notify when the build status changes from fail to pass
     on_failure: always  # Always notify on failure
 ```
-</pre>
-</div>
+
 #### 6. **Deploying from Travis CI**
 
 Travis CI can be used for Continuous Deployment (CD) as well. You can configure it to deploy your application automatically to services like Heroku, AWS, GitHub Pages, etc., after a successful build.
 
 Example of deployment to Heroku in `.travis.yml`:
-<div style="border: 1px solid black; padding: 10px;">
-<pre>
+
 ```yaml
 deploy:
   provider: heroku
@@ -177,8 +169,7 @@ deploy:
   on:
     repo: mygithubuser/myrepository
 ```
-</pre>
-</div>
+
 To encrypt sensitive information like API keys, you can use the [Travis CLI](https://github.com/travis-ci/travis.rb#installation).
 
 
