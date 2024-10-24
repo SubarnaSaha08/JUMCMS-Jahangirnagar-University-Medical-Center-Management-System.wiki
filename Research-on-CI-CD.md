@@ -89,7 +89,7 @@ While Travis CI offers numerous advantages, there are several reasons developers
 #### 10. **Lack of Native Support for Self-Hosting**:
    - Unlike **Jenkins** or **GitLab CI**, Travis CI doesn’t offer an official, easy-to-use self-hosted option. For organizations that require complete control over their CI/CD infrastructure, other tools may be a better fit.
 
-## How To Use Travis Up?
+## How To Use Travis CI?
 
 
 #### 1. **Sign in to Travis CI**
