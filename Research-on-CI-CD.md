@@ -8,7 +8,7 @@ Travis CI’s user-friendly YAML syntax requires fewer lines of configuration. P
 
 *Example*
 
-```
+```yaml
 language: python
 python:
   - "3.8"
