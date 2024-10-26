@@ -97,6 +97,7 @@ x=1
 y = x+ 2
 ```
 ## 6. Naming Conventions
+- File and folder names should use **lowercase with underscores**: `prime_checker`.
 - Variables, functions, and methods should use **lowercase with underscores**: `my_function()`.
 - Class names should use **PascalCase**: `MyClass`.
 - Constants should be written in **all uppercase with underscores**: `MAX_VALUE`.
