@@ -29,7 +29,7 @@ Offline, JU CSE Lab - 203
 
 ## Decisions Taken
 
-- Everyone will start working on the project in a branch named `branch-<member_name>` (e.g., branch-subarna).
+- Everyone will start working on the project in a branch named `branch-<feature>-<member_name_initials>` (e.g., branch-log-in-ss).
 - The scurm meetings will be conducted at `10:30AM` in **every two** days.
 - The format of the git commit messages will be `tag: action` (e.g., feat: add user authentication).Possible tags are:
   - feat: A new feature
