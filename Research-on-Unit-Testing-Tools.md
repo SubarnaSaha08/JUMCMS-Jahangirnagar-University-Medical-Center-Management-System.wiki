@@ -212,7 +212,7 @@ Django provides two main classes for writing tests: `TestCase` and `SimpleTestCa
 4. **Running the Tests**  
    To execute the tests, use the command:  
    ```bash
-   python manage.py test app_name
+   python manage.py test app_name.tests
    ```
    The image below illustrates how to run tests using Django's built-in test framework:
 
