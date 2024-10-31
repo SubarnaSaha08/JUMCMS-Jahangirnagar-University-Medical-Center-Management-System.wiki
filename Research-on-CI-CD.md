@@ -391,12 +391,12 @@ deploy:
   script:
     - aws s3 sync . s3://my-bucket
 ```
-
-**What is GitHub Actions?**
+# Github Actions
+## **What is GitHub Actions?**
 
 GitHub Actions is a continuous integration and continuous delivery (CI/CD) platform built into GitHub. It lets you automate tasks within your software development workflow. Instead of manually running tests, deployments, or other actions, you can define these processes in a configuration file. GitHub Actions then automatically executes these tasks based on events like pushing code, creating a pull request, or on a schedule.
 
-**Why GitHub Actions?**
+## **Why GitHub Actions?**
 
 * **Automation:** Automate repetitive tasks like building, testing, and deploying code. This saves you time and reduces errors.
 * **Integration:**  Seamlessly integrated with GitHub, your code and your automation live in the same place.
@@ -404,14 +404,14 @@ GitHub Actions is a continuous integration and continuous delivery (CI/CD) platf
 * **Community:**  A vast marketplace of pre-built actions created by the community, making it easy to get started.
 * **Cost-effective:**  Free for public repositories and offers generous free usage for private repositories.
 
-**Why *not* GitHub Actions?**
+## **Why *not* GitHub Actions?**
 
 * **Learning curve:**  While generally user-friendly, there's still a learning curve, especially for complex workflows.
 * **Vendor lock-in:**  Your CI/CD processes become tied to GitHub. Switching to another platform later might require adjustments.
 * **Debugging:**  Troubleshooting complex workflows can sometimes be challenging.
 * **Security concerns:**  It's crucial to secure your workflows and secrets to prevent unauthorized access.
 
-**Installation Process for a Django Project**
+## **Installation Process for a Django Project**
 
 Here's a basic example of how to set up GitHub Actions for a Django project. This workflow will run your tests whenever you push code to your repository.
 
