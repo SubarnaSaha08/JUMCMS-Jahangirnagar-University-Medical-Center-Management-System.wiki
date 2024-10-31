@@ -38,7 +38,7 @@ JU CSE department
   - *Today:* Will start designing the Doctor dashboard.
   - *Impediments:* None.
 
-- **FA:**
+- **FB:**
   - *Yesterday:* Completed designing the patient dashboard and worked on making appointment with a doctor.
   - *Today:* Will work on adding the appointment data into database.
   - *Impediments:* Adding data into database.
