@@ -97,10 +97,23 @@ x=1
 y = x+ 2
 ```
 ## 6. Naming Conventions
+- The `app` names in the project should be content-based: `users`, `appointments`.
+- The folder names in the `views` and `static` folders should be role-based: `doctors`, `patients`.
 - File and folder names should use **lowercase with underscores**: `prime_checker`.
 - Variables, functions, and methods should use **lowercase with underscores**: `my_function()`.
 - Class names should use **PascalCase**: `MyClass`.
 - Constants should be written in **all uppercase with underscores**: `MAX_VALUE`.
+- URL routes and names should use **lowercase with hyphens**: `lab-techinician-dashboard`.
+- In each file, code should be enclosed within specific boundaries, such as `Doctor part start` and `Doctor part end`. These boundaries should be role-based.
+ ```python
+ # Doctor part start
+   # Write the code necessary for the functionalities required by the Doctor role
+ # Doctor part end
+
+ # Patient part start
+   # Write the code necessary for the functionalities required by the Patient role
+ # Patient part end
+ ```
 - Avoid using **single-character names** except for counters or iterators (e.g., `i`, `n`).
 - `magic` objects or attributes that live in user-controlled namespaces use both starting and trailing double underscores (e.g., __init__, __import__ or __file__). They should be used only as documented.
 
