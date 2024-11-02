@@ -13,7 +13,7 @@ One can ensure that the Python code adheres to PEP 8 guidelines for readability 
    flake8 .
    ```
 # Description of the Coding Convention
-**PEP 8** is the style guide for Python code, and it provides conventions for writing clean, readable Python code. Here's a summary of the basic conventions from PEP 8:
+In software development, adhering to coding standards is essential for maintaining readability and consistency across projects. This document outlines our implementation of the **PEP 8** coding convention, which serves as a widely accepted guideline for writing Python code. While we have adopted the core principles of **PEP 8**, we have also made certain customizations to better align with our specific project needs and coding style. The following sections will detail these adjustments ensuring clarity and coherence in our codebase.
 
 ## 1. Indentation
 - Use **4 spaces per indentation level**.
@@ -25,8 +25,8 @@ def example():
         print("Use 4 spaces per indentation level.")
 ```
 ## 2. Maximum Line Length
-- Limit all lines to a maximum of **79 characters**.
-- For comments and docstrings, limit to **72 characters**.
+- Limit all lines to a maximum of **100 characters**.
+- For comments and docstrings, limit to **120 characters**.
 
 You can split long lines using parentheses or backslashes:
 
