@@ -25,8 +25,8 @@ def example():
         print("Use 4 spaces per indentation level.")
 ```
 ## 2. Maximum Line Length
-- Limit all lines to a maximum of **100 characters**.
-- For comments and docstrings, limit to **120 characters**.
+- Limit all lines to a maximum of **120 characters**.
+- For comments and docstrings, limit to **170 characters**.
 
 You can split long lines using parentheses or backslashes:
 
