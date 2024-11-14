@@ -71,7 +71,7 @@ Google Meet
 - None
 
 #### Announcements:
-- Reminder: Sprint Review is re-scheduled to November 14 due to update in deadline.
+- Reminder: Sprint Review is re-scheduled to November 15 due to update in deadline.
 
 ## Next Meeting:
 - **Date:** November 13, 2024  
